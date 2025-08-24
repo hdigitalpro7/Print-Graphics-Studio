@@ -133,3 +133,68 @@
     text-align: center;
   }
 }
+/* =========================
+   HELP / CALL SECTION - Responsive
+========================= */
+@media(max-width: 992px) {
+  .help-section {
+    padding: 60px 6%; /* reduce padding on tablets */
+  }
+  .help-info h2 {
+    font-size: 28px;
+  }
+  .help-info p {
+    font-size: 15px;
+  }
+  .help-card {
+    padding: 30px 25px;
+  }
+}
+
+@media(max-width: 768px) {
+  .help-container {
+    flex-direction: column;
+    gap: 40px;
+  }
+  .help-info h2 {
+    font-size: 24px;
+  }
+  .help-info p {
+    font-size: 14px;
+  }
+  .help-buttons {
+    flex-direction: column; /* stack buttons on mobile */
+    gap: 12px;
+  }
+  .call-btn, .whatsapp-btn {
+    width: 100%;
+    max-width: 280px;
+    padding: 12px 0;
+    text-align: center;
+  }
+}
+
+@media(max-width: 480px) {
+  .help-section {
+    padding: 50px 5%;
+  }
+  .help-info h2 {
+    font-size: 20px;
+  }
+  .help-info p {
+    font-size: 13px;
+  }
+  .help-card h3 {
+    font-size: 18px;
+  }
+  .help-meta {
+    font-size: 12px;
+  }
+}
+@media(max-width: 768px) {
+  .help-buttons {
+    flex-direction: column;
+    gap: 12px;
+    align-items: center;  /* center align buttons */
+  }
+}

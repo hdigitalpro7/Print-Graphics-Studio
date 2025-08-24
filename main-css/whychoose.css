@@ -1,9 +1,9 @@
-  /* =========================
+/* =========================
    WHY CHOOSE US - CREATIVE
 ========================= */
 .choose-us-creative {
   background: #f0f4ff;
-  padding: 20px 10%;
+  padding: 80px 10%;
   position: relative;
   overflow: hidden;
   font-family: 'Poppins', sans-serif;
@@ -36,12 +36,13 @@
   max-width: 750px;
   margin: 0 auto 60px;
   line-height: 1.6;
+  text-align: center;
 }
 
 /* Cards grid */
 .choose-us-cards {
   display: flex;
-  flex-wrap: wrap;
+  flex-wrap: wrap;   /* ✅ allow wrapping */
   gap: 40px;
   justify-content: center;
   position: relative;
@@ -125,24 +126,6 @@
   top: 150px;
   right: -50px;
 }
-/* Cards in one line */
-.choose-us-cards {
-  display: flex;
-  justify-content: center;
-  gap: 30px; /* space between cards */
-  flex-wrap: nowrap; /* prevent wrapping */
-  overflow-x: auto; /* allow scrolling on smaller screens */
-  padding-bottom: 10px; /* optional space for scrollbar */
-}
-
-/* Optional: hide scrollbar for modern look */
-.choose-us-cards::-webkit-scrollbar {
-  display: none;
-}
-.choose-us-cards {
-  -ms-overflow-style: none;  /* IE and Edge */
-  scrollbar-width: none;  /* Firefox */
-}
 
 /* Animations */
 @keyframes gradientMove {
@@ -153,11 +136,51 @@
   0%, 100% { transform: translateY(0); }
   50% { transform: translateY(-10px); }
 }
+/* Cards grid */
+.choose-us-cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  justify-content: center;
+  position: relative;
+  z-index: 2;
+}
 
-/* Responsive */
+.choose-card {
+  flex: 1 1 calc(25% - 30px); /* ✅ 4 cards per row */
+  max-width: calc(25% - 30px);
+  min-width: 220px;  /* prevent being too small */
+  background: rgba(255, 255, 255, 0.25);
+  backdrop-filter: blur(15px);
+  border-radius: 25px;
+  padding: 35px 25px;
+  text-align: center;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.08);
+  transition: all 0.5s ease;
+  position: relative;
+}
+/* ✅ Responsive Design */
+@media(max-width: 992px){
+  .choose-us-title { font-size: 34px; }
+  .choose-us-subtitle { font-size: 15px; margin-bottom: 40px; }
+  .choose-card { width: 220px; padding: 25px 20px; }
+}
+
 @media(max-width: 768px){
+  .choose-us-creative { padding: 60px 6%; }
   .choose-us-cards {
     flex-direction: column;
     align-items: center;
+    gap: 25px;
   }
+  .choose-card { width: 100%; max-width: 350px; }
+  .shape1, .shape2, .shape3 { opacity: 0.1; } /* lighter for small screens */
+}
+
+@media(max-width: 480px){
+  .choose-us-title { font-size: 26px; }
+  .choose-us-subtitle { font-size: 14px; }
+  .choose-card h3 { font-size: 18px; }
+  .choose-card p { font-size: 14px; }
+  .icon-circle { width: 60px; height: 60px; font-size: 26px; }
 }

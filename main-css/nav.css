@@ -186,6 +186,9 @@
 
     /* MOBILE */
     @media(max-width:768px){
+      .top-info{
+        display: none;
+      }
       nav{
         top:0;
         border-radius:0;
