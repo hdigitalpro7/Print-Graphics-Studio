@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Creative Modern Navbar</title>
+<link rel="stylesheet" href="main-css/nav.css">
+<link rel="stylesheet" href="main-css/marquee.css">
+<link rel="stylesheet" href="main-css/whychoose.css">
+<link rel="stylesheet" href="main-css/footer.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+ <!-- TOP INFO -->
+  <div class="top-info">
+    <div>
+      <a href="tel:+64220239039"><i class="fas fa-phone"></i> +64 220239039 | +64 223424041</a>
+      <a href="mailto:panmuregraphics@gmail.com"><i class="fas fa-envelope"></i> panmuregraphics@gmail.com</a>
+      <a href="#"><i class="fas fa-map-marker-alt"></i> 53 Queens Road, Auckland</a>
+    </div>
+    <div>
+      <a href="#"><i class="fab fa-facebook-f"></i></a>
+      <a href="#"><i class="fab fa-whatsapp"></i></a>
+      <a href="#"><i class="fab fa-instagram"></i></a>
+    </div>
+  </div>
+
+  <!-- NAVBAR -->
+  <nav>
+    <div class="logo">
+      <img src="IMAGES/fd.png" alt="Logo"> Print & Graphics Studio
+    </div>
+
+    <!-- TOGGLE BUTTON -->
+    <button id="toggleBtn" class="toggle-btn" onclick="toggleMenu()">
+      <i class="fas fa-bars"></i>
+    </button>
+
+    <div class="menu" id="menu">
+      <a href="index.html"><i class="fas fa-home"></i> Home</a>
+      <a href="about.html"><i class="fas fa-info-circle"></i> AboutUs</a>
+
+      <!-- DROPDOWN -->
+      <div class="dropdown">
+        <a href="javascript:void(0)" onclick="toggleDropdown(event)">
+          <i class="fas fa-cogs"></i> Services
+        </a>
+        <div class="dropdown-menu">
+          <a href="service-sign.html">All Signage</a>
+          <a href="service-graphic.html">Graphic Designing</a>
+          <a href="service-large.html">Large Printing</a>
+          <a href="service-digital.html">Digital Printing</a>
+          <a href="service-web.html">Website Designing</a>
+        </div>
+      </div>
+
+      <a href="graphic.html"><i class="fas fa-user-edit"></i> GraphicDesigner</a>
+      <a href="file-sepci.html"><i class="fas fa-file-alt"></i> FileSpecifications</a>
+      <a href="contact-us.html"><i class="fas fa-envelope"></i> Contact</a>
+      <button class="quote-btn">Get Quote</button>
+    </div>
+  </nav>
+<!-- Contact Section --> 
+<section class="contact-section">
+  <div class="container">
+    <div class="contact-wrapper">
+      
+      <!-- Left Info -->
+      <div class="contact-info">
+        <h2>Let’s Talk</h2>
+        <p>We’d love to hear from you. Whether you have a question about our services, pricing, or anything else, our team is ready to answer all your questions.</p>
+        
+        <div class="info-box">
+          <h4>Email</h4>
+          <p>panmuregraphics@gmail.com</p>
+        </div>
+        <div class="info-box">
+          <h4>Phone</h4>
+          <p>+64 220239039 | +64 223424041</p>
+        </div>
+        <div class="info-box">
+          <h4>Address</h4>
+          <p>53 Queens Road, Panmure, Auckland, New Zealand</p>
+        </div>    
+
+      </div>
+   <!-- Right Form -->
+      <div class="contact-form">
+        <h3>Send a Message</h3>
+        <form id="whatsappForm">
+          <input type="text" id="name" placeholder="Your Name" required>
+          <input type="email" id="email" placeholder="Your Email" required>
+          <input type="text" id="subject" placeholder="Subject">
+          <textarea id="message" placeholder="Your Message" required></textarea>
+          <button type="submit">Send on WhatsApp</button>
+        </form>
+      </div>
+      <script>
+  document.getElementById("whatsappForm").addEventListener("submit", function(e) {
+    e.preventDefault();
+
+    let name = document.getElementById("name").value;
+    let email = document.getElementById("email").value;
+    let subject = document.getElementById("subject").value;
+    let message = document.getElementById("message").value;
+
+    let phone = "919779326242"; // apna WhatsApp number yahan daalo
+
+    let whatsappMessage = 
+      "New Contact Form Submission:%0A" +
+      "👤 Name: " + name + "%0A" +
+      "📧 Email: " + email + "%0A" +
+      "📝 Subject: " + subject + "%0A" +
+      "💬 Message: " + message;
+
+    window.open("https://wa.me/" + phone + "?text=" + whatsappMessage, "_blank");
+  });
+</script>
+
+    </div>
+  </div>
+  <!-- Map Section -->
+        <div class="map-section">
+          <h3>Find Us on Map</h3>
+          <div class="map-container">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3190.610274006974!2d174.85086157531688!3d-36.89967058235098!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6d0d4963a5db51db%3A0xcaff34504d14d430!2s53%20Queens%20Road%2C%20Panmure%2C%20Auckland%201072%2C%20New%20Zealand!5e0!3m2!1sen!2sin!4v1756016163562!5m2!1sen!2sin" 
+              width="100%" height="360" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+          </div>
+        </div>
+      
+</section>
+
+<!-- CSS -->
+<style>
+.contact-section {
+  background: #fff;
+  padding: 80px 10%;
+  font-family: 'Poppins', sans-serif;
+  margin-top: 40px;
+}
+
+.contact-wrapper {
+  display: flex;
+  gap: 40px;
+  align-items: flex-start;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.contact-info {
+  flex: 1;
+  min-width: 280px;
+}
+
+.contact-info h2 {
+  font-size: 32px;
+  font-weight: 700;
+  color: #222;
+  margin-bottom: 15px;
+}
+
+.contact-info p {
+  color: #555;
+  margin-bottom: 25px;
+  line-height: 1.6;
+}
+
+.info-box {
+  margin-bottom: 20px;
+  padding: 15px;
+  border-left: 4px solid #6a0dad;
+  background: #fafafa;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.05);
+  border-radius: 8px;
+}
+
+.info-box h4 {
+  margin: 0;
+  font-size: 18px;
+  color: #6a0dad;
+}
+
+.info-box p {
+  margin: 5px 0 0;
+  color: #333;
+  font-weight: 500;
+}
+
+/* Map Section */
+.map-section,
+.streetview-section {
+  margin-top: 30px;
+}
+
+.map-section h3,
+.streetview-section h3 {
+  font-size: 20px;
+  margin-bottom: 15px;
+  color: #6a0dad;
+}
+
+.map-container,
+.streetview-container {
+  width: 100%;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+/* Right Contact Form */
+.contact-form {
+  flex: 1;
+  min-width: 300px;
+  background: #fff;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+}
+
+.contact-form h3 {
+  margin-bottom: 20px;
+  font-size: 24px;
+  color: #6a0dad;
+}
+
+.contact-form form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  padding: 14px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  outline: none;
+  font-size: 15px;
+  transition: 0.3s;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  border-color: #6a0dad;
+  box-shadow: 0 0 6px rgba(106,13,173,0.2);
+}
+
+.contact-form textarea {
+  resize: none;
+  min-height: 120px;
+}
+
+.contact-form button {
+  padding: 14px;
+  border: none;
+  border-radius: 8px;
+  background: linear-gradient(45deg, #6a0dad, #9b30ff);
+  color: #fff;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.contact-form button:hover {
+  background: linear-gradient(45deg, #9b30ff, #6a0dad);
+  box-shadow: 0 4px 15px rgba(106,13,173,0.3);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .contact-wrapper {
+    flex-direction: column;
+  }
+  /* Right Contact Form */
+.contact-form {
+  flex: 1;
+  width: 400px;
+  background: #fff;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+}
+}
+</style>
+
+
+
+<div class="marquee-container">
+  <div class="marquee">
+    <div class="marquee-content">
+      <span class="highlight">Creative Designs</span> ★ 
+      <span>Brand Identity</span> ★ 
+      <span class="highlight">Print & Graphics</span> ★ 
+      <span>UI/UX Magic</span> ★ 
+      <span class="highlight">Visual Storytelling</span> ★ 
+      <span>Modern Aesthetics</span> ★ 
+      <span class="highlight">Contact Now</span> ★ 
+      <span>+64 220239039 +64 223424041</span> 
+    </div>
+  </div>
+</div>
+
+
+
+
+
+<!-- Creative Footer with Purple Box Shadow Hover -->
+<footer class="creative-footer">
+  <div class="footer-container">
+    <!-- About -->
+    <div class="footer-card">
+      <h2>Print & Graphics Studio</h2>
+      <p>Transforming your ideas into stunning prints & designs. Creativity meets quality in every project.</p>
+      <div class="social-icons">
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+      <a href="#"><i class="fab fa-tiktok"></i></a>
+<a href="#"><i class="fab fa-whatsapp"></i></a>
+
+      </div>
+    </div>
+
+    <!-- Quick Links -->
+    <div class="footer-card">
+      <h3>Quick Links</h3>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Services</a></li>
+        <li><a href="#">Portfolio</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </div>
+
+    <!-- Services -->
+    <div class="footer-card">
+      <h3>Our Services</h3>
+      <ul>
+        <li>Business Cards</li>
+        <li>Logo Design</li>
+        <li>Banners & Posters</li>
+        <li>Brand Identity</li>
+      </ul>
+    </div>
+
+    <!-- Contact Info -->
+    <div class="footer-card">
+      <h3>Contact Info</h3>
+      <ul>
+        <li>📍  53 Queens Road, Auckland</li>
+        <li>📞 +64 220239039 | +64 223424041</li>
+        <li>✉️  panmuregraphics@gmail.com</li>
+        <li>🕒 Mon-Sat: 9:00 AM - 6:00 PM</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>&copy; 2025 Print & Graphics Studio. All Rights Reserved.</p>
+  </div>
+</footer>
+
+<script src="main script/slider.js"></script>
+<script src="main script/toggle.js"></script>
+</body>
+</html>

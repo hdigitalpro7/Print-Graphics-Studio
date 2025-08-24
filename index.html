@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Creative Modern Navbar</title>
+<link rel="stylesheet" href="main-css/nav.css">
+<link rel="stylesheet" href="main-css/hero.css">
+<link rel="stylesheet" href="main-css/about.css">
+<link rel="stylesheet" href="main-css/service.css">
+<link rel="stylesheet" href="main-css/marquee.css">
+<link rel="stylesheet" href="main-css/whychoose.css">
+<link rel="stylesheet" href="main-css/call.css">
+<link rel="stylesheet" href="main-css/footer.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+ <!-- TOP INFO -->
+  <div class="top-info">
+    <div>
+      <a href="tel:+64220239039"><i class="fas fa-phone"></i> +64 220239039 | +64 223424041</a>
+      <a href="mailto:panmuregraphics@gmail.com"><i class="fas fa-envelope"></i> panmuregraphics@gmail.com</a>
+      <a href="#"><i class="fas fa-map-marker-alt"></i> 53 Queens Road, Auckland</a>
+    </div>
+    <div>
+      <a href="#"><i class="fab fa-facebook-f"></i></a>
+      <a href="#"><i class="fab fa-whatsapp"></i></a>
+      <a href="#"><i class="fab fa-instagram"></i></a>
+    </div>
+  </div>
+
+  <!-- NAVBAR -->
+  <nav>
+    <div class="logo">
+      <img src="IMAGES/fd.png" alt="Logo"> Print & Graphics Studio
+    </div>
+
+    <!-- TOGGLE BUTTON -->
+    <button id="toggleBtn" class="toggle-btn" onclick="toggleMenu()">
+      <i class="fas fa-bars"></i>
+    </button>
+
+    <div class="menu" id="menu">
+      <a href="index.html"><i class="fas fa-home"></i> Home</a>
+      <a href="about.html"><i class="fas fa-info-circle"></i> AboutUs</a>
+
+      <!-- DROPDOWN -->
+      <div class="dropdown">
+        <a href="javascript:void(0)" onclick="toggleDropdown(event)">
+          <i class="fas fa-cogs"></i> Services
+        </a>
+        <div class="dropdown-menu">
+          <a href="service-sign.html">All Signage</a>
+          <a href="service-graphic.html">Graphic Designing</a>
+          <a href="service-large.html">Large Printing</a>
+          <a href="service-digital.html">Digital Printing</a>
+          <a href="service-web.html">Website Designing</a>
+        </div>
+      </div>
+
+      <a href="graphic.html"><i class="fas fa-user-edit"></i> GraphicDesigner</a>
+      <a href="file-sepci.html"><i class="fas fa-file-alt"></i> FileSpecifications</a>
+      <a href="contact-us.html"><i class="fas fa-envelope"></i> Contact</a>
+      <button class="quote-btn">Get Quote</button>
+    </div>
+  </nav>
+
+<!-- HERO BANNER SLIDER -->
+<section class="hero-banner">
+  <div class="slides">
+    <!-- SLIDE 1 -->
+    <div class="slide active">
+      <div class="hero-content">
+        <span class="tagline">Premium Quality Prints</span>
+        <h1>Business Cards</h1>
+        <p>Stand out with premium business cards designed for lasting impressions. 
+           Crafted with modern designs and the highest quality finish.</p>
+        <ul class="features">
+          <li>✔ Matte & Gloss Finish</li>
+          <li>✔ Custom Shapes & Sizes</li>
+          <li>✔ Next-Day Delivery Available</li>
+        </ul>
+        <div class="hero-actions">
+          <button class="hero-btn">Get Started</button>
+        </div>
+      </div>
+      <div class="hero-image">
+        <img src="IMAGES/imager-pica-Photoroom.png" alt="Business Cards">
+      </div>
+    </div>
+
+    <!-- SLIDE 2 -->
+    <div class="slide">
+      <div class="hero-content">
+        <span class="tagline">Creative Branding</span>
+        <h1>Poster Design</h1>
+        <p>Grab attention with visually striking posters for any occasion.</p>
+        <ul class="features">
+          <li>✔ Eye-Catching Visuals</li>
+          <li>✔ Multiple Sizes & Formats</li>
+          <li>✔ Professional Print-Ready Files</li>
+        </ul>
+        <div class="hero-actions">
+          <button class="hero-btn">Get Started</button>
+        </div>
+      </div>
+      <div class="hero-image">
+        <img src="IMAGES/imager1-pica-Photoroom.png" alt="Poster Design">
+      </div>
+    </div>
+
+    <!-- SLIDE 3 -->
+    <div class="slide">
+      <div class="hero-content">
+        <span class="tagline">Build Your Brand</span>
+        <h1>Logo Design</h1>
+        <p>Create memorable logos that reflect your brand’s identity.</p>
+        <ul class="features">
+          <li>✔ Unique & Custom Concepts</li>
+          <li>✔ Multiple Revisions</li>
+          <li>✔ Vector Files Included</li>
+        </ul>
+        <div class="hero-actions">
+          <button class="hero-btn">Get Started</button>
+        </div>
+      </div>
+      <div class="hero-image">
+        <img src="IMAGES/imager2-pica-Photoroom.png" alt="Logo Design">
+      </div>
+    </div>
+
+    <!-- SLIDE 4 -->
+    <div class="slide">
+      <div class="hero-content">
+        <span class="tagline">Modern & Responsive</span>
+        <h1>Website Designing</h1>
+        <p>Build sleek, modern websites with responsive, mobile-friendly layouts.</p>
+        <ul class="features">
+          <li>✔ Fully Responsive</li>
+          <li>✔ SEO Optimized</li>
+          <li>✔ Fast & Secure</li>
+        </ul>
+        <div class="hero-actions">
+          <button class="hero-btn">Get Started</button>
+        </div>
+      </div>
+      <div class="hero-image">
+        <img src="IMAGES/imager3-pica-Photoroom.png" alt="Website Designing">
+      </div>
+    </div>
+  </div>
+
+  <!-- Navigation dots -->
+  <div class="dots">
+    <span class="dot active"></span>
+    <span class="dot"></span>
+    <span class="dot"></span>
+    <span class="dot"></span>
+  </div>
+</section>
+
+<style>
+
+</style>
+
+
+<!-- ABOUT SECTION -->
+<section class="about-section">
+  <div class="about-container">
+    <!-- Left Content -->
+    <div class="about-text fade-in-left">
+      <h2><span>About</span> Print & Graphics Studio</h2>
+      <p>
+        Since 2014, we’ve been turning ideas into stunning prints. 
+        Rebranded in 2025, Print & Graphics Studio is your creative hub 
+        for <strong>printing, signage, and design</strong> solutions. 
+        From <em>business cards</em> to <em>shop signage</em>, 
+        we deliver quality, speed, and creativity – every time.
+      </p>
+      <ul>
+        <li> Business Cards & Flyers</li>
+        <li> Posters & Banners</li>
+        <li> Shop & Window Signage</li>
+        <li> Custom T-Shirts & Labels</li>
+      </ul>
+      <a href="#services" class="about-btn">Discover More</a>
+    </div>
+
+    <!-- Right Image -->
+    <div class="about-img fade-in-right">
+      <div class="img-frame">
+        <div class="img-overlay"></div>
+        <img src="IMAGES/WhatsApp Image 2025-08-11 at 10.55.50 AM.jpeg" alt="About Print Studio">
+      </div>
+    </div>
+  </div>
+
+  <!-- Floating Shapes -->
+  <div class="shape shape1"></div>
+  <div class="shape shape2"></div>
+  <div class="shape shape3"></div>
+</section>
+
+<section class="services-section" aria-labelledby="servicesTitle">
+
+  <h2 id="servicesTitle" class="services-title">Our Services</h2>
+  <p class="services-subtitle">Explore the wide range of professional services we offer to bring your vision to life.</p>
+
+  <div class="services-grid">
+
+    <!-- Service 1 -->
+    <article class="service-card" tabindex="0">
+      <div class="card-media">
+        <img src="service-img/img1.jpeg" alt="All Signage" class="service-img" />
+      </div>
+      <div class="card-body">
+        <h3 class="service-title">All Signage</h3>
+        <p class="service-desc">Custom signage solutions for your business, including indoor and outdoor signs, banners, and more.</p>
+        <a href="service-sign.html" class="btn-order">View More</a>
+      </div>
+    </article>
+
+    <!-- Service 2 -->
+    <article class="service-card" tabindex="0">
+      <div class="card-media">
+        <img src="service-img/img2.png" alt="Graphic Designing" class="service-img" />
+      </div>
+      <div class="card-body">
+        <h3 class="service-title">Graphic Designing</h3>
+        <p class="service-desc">Creative logos, flyers, brochures, posters, and branding designs tailored to your business needs.</p>
+        <a href="service-graphic.html" class="btn-order">View More</a>
+      </div>
+    </article>
+
+    <!-- Service 3 -->
+    <article class="service-card" tabindex="0">
+      <div class="card-media">
+        <img src="service-img/img3.jpeg" alt="Large Printing" class="service-img" />
+      </div>
+      <div class="card-body">
+        <h3 class="service-title">Large Printing</h3>
+        <p class="service-desc">High-quality large format printing for banners, hoardings, posters, and vehicle wraps.</p>
+        <a href="service-large.html" class="btn-order">View More</a>
+      </div>
+    </article>
+
+    <!-- Service 4 -->
+    <article class="service-card" tabindex="0">
+      <div class="card-media">
+        <img src="service-img/img4.jpeg" alt="Digital Printing" class="service-img" />
+      </div>
+      <div class="card-body">
+        <h3 class="service-title">Digital Printing</h3>
+        <p class="service-desc">Fast and precise digital prints for business cards, flyers, invitations, and personalized items.</p>
+        <a href="service-digital.html" class="btn-order">View More</a>
+      </div>
+    </article>
+    
+    <!-- Service 5 -->
+<article class="service-card" tabindex="0">
+  <div class="card-media">
+    <img src="service-img/img5.jpeg" alt="File Specifications" class="service-img" />
+  </div>
+  <div class="card-body">
+    <h3 class="service-title">FileSpecifications</h3>
+    <p class="service-desc">Providing detailed file specifications and standards to ensure your projects meet professional quality and consistency.</p>
+    <a href="file-sepci.html" class="btn-order">View More</a>
+  </div>
+</article>
+
+    <!-- Service 6 -->
+    <article class="service-card" tabindex="0">
+      <div class="card-media">
+        <img src="service-img/img6.jpeg" alt="Website Designing" class="service-img" />
+      </div>
+      <div class="card-body">
+        <h3 class="service-title">Website Designing</h3>
+        <p class="service-desc">Crafting responsive and user-friendly websites that make your brand stand out online.</p>
+        <a href="service-web.html" class="btn-order">View More</a>
+      </div>
+    </article>
+
+  </div>
+</section>
+<div class="marquee-container">
+  <div class="marquee">
+    <div class="marquee-content">
+      <span class="highlight">Creative Designs</span> ★ 
+      <span>Brand Identity</span> ★ 
+      <span class="highlight">Print & Graphics</span> ★ 
+      <span>UI/UX Magic</span> ★ 
+      <span class="highlight">Visual Storytelling</span> ★ 
+      <span>Modern Aesthetics</span> ★ 
+      <span class="highlight">Contact Now</span> ★ 
+      <span>+64 220239039 +64 223424041</span> 
+    </div>
+  </div>
+</div>
+
+<!-- =========================
+   WHY CHOOSE US - CREATIVE
+========================= -->
+<section class="choose-us-creative">
+  <div class="container">
+    <h2 class="choose-us-title">Why Choose Us</h2>
+    <p class="choose-us-subtitle">We merge creativity, technology, and quality to deliver exceptional results for your brand.</p>
+
+    <div class="choose-us-cards">
+      <div class="choose-card">
+        <div class="icon-circle">🚀</div>
+        <h3>Fast & Reliable</h3>
+        <p>Our projects are delivered on time without compromising on quality.</p>
+      </div>
+
+      <div class="choose-card">
+        <div class="icon-circle">💎</div>
+        <h3>Premium Quality</h3>
+        <p>We provide professional services that elevate your brand's image.</p>
+      </div>
+
+      <div class="choose-card">
+        <div class="icon-circle">🎨</div>
+        <h3>Creative Designs</h3>
+        <p>Unique, eye-catching designs that make your brand memorable.</p>
+      </div>
+
+      <div class="choose-card">
+        <div class="icon-circle">🤝</div>
+        <h3>Trusted Support</h3>
+        <p>We guide and support you at every step with expert advice.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Floating shapes -->
+  <div class="shape shape1"></div>
+  <div class="shape shape2"></div>
+  <div class="shape shape3"></div>
+</section>
+
+<!-- Make sure to include Font Awesome in <head> -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+<section class="help-section">
+  <div class="container help-container">
+    <!-- Left Info -->
+    <div class="help-info">
+      <h2>Need Help? <span class="highlight">Call Us</span></h2>
+      <p>Fast, friendly support for quotes, design guidance, and urgent print jobs.</p>
+      <ul class="help-features">
+        <li><i class="fas fa-bolt"></i> Instant response during business hours</li>
+        <li><i class="fas fa-headset"></i> Expert guidance on files & materials</li>
+        <li><i class="fas fa-calendar-day"></i> Same-day options available</li>
+      </ul>
+    </div>
+
+    <!-- Right Contact Card -->
+    <div class="help-card">
+      <h3>Print & Graphics Studio</h3>
+      <div class="help-buttons">
+        <a href="tel:+919876543210" class="call-btn"><i class="fas fa-phone-alt"></i> Call Now</a>
+        <a href="https://wa.me/919876543210" class="whatsapp-btn"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+      </div>
+      <p class="help-meta">
+        <i class="far fa-clock"></i> Mon–Sat, 10:00–19:00 <br>
+        <i class="far fa-envelope"></i> hello@yourstudio.com <br>
+        Prefer a callback? Ping us on WhatsApp with your name & city.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- Creative Footer with Purple Box Shadow Hover -->
+<footer class="creative-footer">
+  <div class="footer-container">
+    <!-- About -->
+    <div class="footer-card">
+      <h2>Print & Graphics Studio</h2>
+      <p>Transforming your ideas into stunning prints & designs. Creativity meets quality in every project.</p>
+      <div class="social-icons">
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+      <a href="#"><i class="fab fa-tiktok"></i></a>
+<a href="#"><i class="fab fa-whatsapp"></i></a>
+
+      </div>
+    </div>
+
+    <!-- Quick Links -->
+    <div class="footer-card">
+      <h3>Quick Links</h3>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Services</a></li>
+        <li><a href="#">Portfolio</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </div>
+
+    <!-- Services -->
+    <div class="footer-card">
+      <h3>Our Services</h3>
+      <ul>
+        <li>Business Cards</li>
+        <li>Logo Design</li>
+        <li>Banners & Posters</li>
+        <li>Brand Identity</li>
+      </ul>
+    </div>
+
+    <!-- Contact Info -->
+    <div class="footer-card">
+      <h3>Contact Info</h3>
+      <ul>
+        <li>📍  53 Queens Road, Auckland</li>
+        <li>📞 +64 220239039 | +64 223424041</li>
+        <li>✉️  panmuregraphics@gmail.com</li>
+        <li>🕒 Mon-Sat: 9:00 AM - 6:00 PM</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>&copy; 2025 Print & Graphics Studio. All Rights Reserved.</p>
+  </div>
+</footer>
+
+<script src="main script/slider.js"></script>
+<script src="main script/toggle.js"></script>
+</body>
+</html>

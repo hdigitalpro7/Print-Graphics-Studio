@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Creative Modern Navbar</title>
+<link rel="stylesheet" href="main-css/nav.css">
+<link rel="stylesheet" href="main-css/marquee.css">
+<link rel="stylesheet" href="main-css/whychoose.css">
+<link rel="stylesheet" href="main-css/footer.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- TOP INFO -->
+  <div class="top-info">
+    <div>
+      <a href="tel:+64220239039"><i class="fas fa-phone"></i> +64 220239039 | +64 223424041</a>
+      <a href="mailto:panmuregraphics@gmail.com"><i class="fas fa-envelope"></i> panmuregraphics@gmail.com</a>
+      <a href="#"><i class="fas fa-map-marker-alt"></i> 53 Queens Road, Auckland</a>
+    </div>
+    <div>
+      <a href="#"><i class="fab fa-facebook-f"></i></a>
+      <a href="#"><i class="fab fa-whatsapp"></i></a>
+      <a href="#"><i class="fab fa-instagram"></i></a>
+    </div>
+  </div>
+
+  <!-- NAVBAR -->
+  <nav>
+    <div class="logo">
+      <img src="IMAGES/fd.png" alt="Logo"> Print & Graphics Studio
+    </div>
+
+    <!-- TOGGLE BUTTON -->
+    <button id="toggleBtn" class="toggle-btn" onclick="toggleMenu()">
+      <i class="fas fa-bars"></i>
+    </button>
+
+    <div class="menu" id="menu">
+      <a href="index.html"><i class="fas fa-home"></i> Home</a>
+      <a href="about.html"><i class="fas fa-info-circle"></i> AboutUs</a>
+
+      <!-- DROPDOWN -->
+      <div class="dropdown">
+        <a href="javascript:void(0)" onclick="toggleDropdown(event)">
+          <i class="fas fa-cogs"></i> Services
+        </a>
+        <div class="dropdown-menu">
+          <a href="service-sign.html">All Signage</a>
+          <a href="service-graphic.html">Graphic Designing</a>
+          <a href="service-large.html">Large Printing</a>
+          <a href="service-digital.html">Digital Printing</a>
+          <a href="service-web.html">Website Designing</a>
+        </div>
+      </div>
+
+      <a href="graphic.html"><i class="fas fa-user-edit"></i> GraphicDesigner</a>
+      <a href="file-sepci.html"><i class="fas fa-file-alt"></i> FileSpecifications</a>
+      <a href="contact-us.html"><i class="fas fa-envelope"></i> Contact</a>
+      <button class="quote-btn">Get Quote</button>
+    </div>
+  </nav>
+
+<!-- Graphic Designing Section -->
+<section class="graphic-design-section">
+  <div class="container">
+    <div class="graphic-row">
+      <!-- Left Content -->
+      <div class="graphic-content">
+        <h2><span>Graphic Designing</span> – Bring Your Ideas to Life ✨</h2>
+        <p>
+          At <b>Print & Graphics Studio, Panmure, Auckland</b>, we believe every design tells a story—and yours deserves to shine!  
+          From <b>flyers</b>, <b>signage</b>, <b>posters</b>, <b>business cards</b>, <b>brochures</b>, <b>banners</b>, to <b>stickers</b>,  
+          our creative design team transforms your vision into <span class="highlight">stunning visuals</span>.
+        </p>
+
+        <div class="design-points">
+          <div class="point">✔️ Custom designs tailored to your business</div>
+          <div class="point">✔️ Modern trends & creative innovation</div>
+          <div class="point">✔️ From concept to print-ready perfection</div>
+          <div class="point">✔️ 100% satisfaction-focused approach</div>
+        </div>
+
+        <div class="pricing-box">
+          <h3>💰 Starting at <span>$45 NZD / hr</span></h3>
+          <p>Affordable, professional, and creative solutions for your brand.</p>
+        </div>
+
+        <a href="#contact" class="cta-btn">Let’s Create Your Design 🚀</a>
+      </div>
+
+      <!-- Right Image -->
+      <div class="graphic-image">
+        <img src="IMAGES/WhatsApp Image 2025-08-11 at 10.55.59 AM.jpeg" alt="Graphic Design Creative">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CSS -->
+<style>
+.graphic-design-section {
+  padding: 80px 10%;
+  background: #fff;
+  font-family: 'Poppins', sans-serif;
+  margin-top: 40px;
+}
+
+.graphic-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 50px;
+  flex-wrap: wrap;
+}
+
+.graphic-content {
+  flex: 1;
+  min-width: 320px;
+}
+
+.graphic-content h2 {
+  font-size: 36px;
+  font-weight: 700;
+  color: #222;
+  margin-bottom: 20px;
+  line-height: 1.3;
+}
+.graphic-content h2 span {
+  color: #6a11cb;
+  background: linear-gradient(45deg, #6a11cb, #2575fc);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.graphic-content p {
+  font-size: 16px;
+  line-height: 1.8;
+  color: #444;
+  margin-bottom: 20px;
+}
+
+.design-points {
+  margin: 20px 0;
+}
+.design-points .point {
+  background: #f8f8ff;
+  padding: 10px 15px;
+  border-left: 5px solid #6a11cb;
+  margin-bottom: 10px;
+  border-radius: 6px;
+  font-size: 15px;
+  color: #333;
+  transition: 0.3s;
+}
+.design-points .point:hover {
+  background: #6a11cb;
+  color: #fff;
+  transform: translateX(5px);
+}
+
+.pricing-box {
+  margin: 20px 0;
+  padding: 15px;
+  background: #fafafa;
+  border: 2px dashed #6a11cb;
+  border-radius: 10px;
+  text-align: center;
+}
+.pricing-box h3 {
+  font-size: 22px;
+  color: #222;
+}
+.pricing-box h3 span {
+  color: #2575fc;
+  font-weight: 700;
+}
+.pricing-box p {
+  font-size: 14px;
+  color: #666;
+}
+
+.cta-btn {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 12px 25px;
+  font-size: 16px;
+  font-weight: 600;
+  background: linear-gradient(45deg, #6a11cb, #2575fc);
+  color: #fff;
+  text-decoration: none;
+  border-radius: 50px;
+  transition: 0.3s;
+  box-shadow: 0 5px 15px rgba(106, 17, 203, 0.3);
+}
+.cta-btn:hover {
+  background: linear-gradient(45deg, #2575fc, #6a11cb);
+  transform: scale(1.05);
+  box-shadow: 0 8px 20px rgba(37, 117, 252, 0.4);
+}
+
+.graphic-image {
+  flex: 1;
+  text-align: center;
+  min-width: 300px;
+}
+.graphic-image img {
+  width: 100%;
+  max-width: 500px;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+  transition: 0.3s;
+}
+.graphic-image img:hover {
+  transform: scale(1.05) rotate(1deg);
+}
+.highlight {
+  color: #2575fc;
+  font-weight: 600;
+}
+</style>
+
+
+
+<div class="marquee-container">
+  <div class="marquee">
+    <div class="marquee-content">
+      <span class="highlight">Creative Designs</span> ★ 
+      <span>Brand Identity</span> ★ 
+      <span class="highlight">Print & Graphics</span> ★ 
+      <span>UI/UX Magic</span> ★ 
+      <span class="highlight">Visual Storytelling</span> ★ 
+      <span>Modern Aesthetics</span> ★ 
+      <span class="highlight">Contact Now</span> ★ 
+      <span>+64 220239039 +64 223424041</span> 
+    </div>
+  </div>
+</div>
+
+
+
+<!-- Creative Footer with Purple Box Shadow Hover -->
+<footer class="creative-footer">
+  <div class="footer-container">
+    <!-- About -->
+    <div class="footer-card">
+      <h2>Print & Graphics Studio</h2>
+      <p>Transforming your ideas into stunning prints & designs. Creativity meets quality in every project.</p>
+      <div class="social-icons">
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+      <a href="#"><i class="fab fa-tiktok"></i></a>
+<a href="#"><i class="fab fa-whatsapp"></i></a>
+
+      </div>
+    </div>
+
+    <!-- Quick Links -->
+    <div class="footer-card">
+      <h3>Quick Links</h3>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Services</a></li>
+        <li><a href="#">Portfolio</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </div>
+
+    <!-- Services -->
+    <div class="footer-card">
+      <h3>Our Services</h3>
+      <ul>
+        <li>Business Cards</li>
+        <li>Logo Design</li>
+        <li>Banners & Posters</li>
+        <li>Brand Identity</li>
+      </ul>
+    </div>
+
+    <!-- Contact Info -->
+    <div class="footer-card">
+      <h3>Contact Info</h3>
+      <ul>
+        <li>📍  53 Queens Road, Auckland</li>
+        <li>📞 +64 220239039 | +64 223424041</li>
+        <li>✉️  panmuregraphics@gmail.com</li>
+        <li>🕒 Mon-Sat: 9:00 AM - 6:00 PM</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>&copy; 2025 Print & Graphics Studio. All Rights Reserved.</p>
+  </div>
+</footer>
+
+
+<script src="main script/slider.js"></script>
+<script src="main script/toggle.js"></script>
+</body>
+</html>

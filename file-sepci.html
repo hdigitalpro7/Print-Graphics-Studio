@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Creative Modern Navbar</title>
+<link rel="stylesheet" href="main-css/nav.css">
+<link rel="stylesheet" href="main-css/marquee.css">
+<link rel="stylesheet" href="main-css/whychoose.css">
+<link rel="stylesheet" href="main-css/footer.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+ <!-- TOP INFO -->
+  <div class="top-info">
+    <div>
+      <a href="tel:+64220239039"><i class="fas fa-phone"></i> +64 220239039 | +64 223424041</a>
+      <a href="mailto:panmuregraphics@gmail.com"><i class="fas fa-envelope"></i> panmuregraphics@gmail.com</a>
+      <a href="#"><i class="fas fa-map-marker-alt"></i> 53 Queens Road, Auckland</a>
+    </div>
+    <div>
+      <a href="#"><i class="fab fa-facebook-f"></i></a>
+      <a href="#"><i class="fab fa-whatsapp"></i></a>
+      <a href="#"><i class="fab fa-instagram"></i></a>
+    </div>
+  </div>
+
+  <!-- NAVBAR -->
+  <nav>
+    <div class="logo">
+      <img src="IMAGES/fd.png" alt="Logo"> Print & Graphics Studio
+    </div>
+
+    <!-- TOGGLE BUTTON -->
+    <button id="toggleBtn" class="toggle-btn" onclick="toggleMenu()">
+      <i class="fas fa-bars"></i>
+    </button>
+
+    <div class="menu" id="menu">
+      <a href="index.html"><i class="fas fa-home"></i> Home</a>
+      <a href="about.html"><i class="fas fa-info-circle"></i> AboutUs</a>
+
+      <!-- DROPDOWN -->
+      <div class="dropdown">
+        <a href="javascript:void(0)" onclick="toggleDropdown(event)">
+          <i class="fas fa-cogs"></i> Services
+        </a>
+        <div class="dropdown-menu">
+          <a href="service-sign.html">All Signage</a>
+          <a href="service-graphic.html">Graphic Designing</a>
+          <a href="service-large.html">Large Printing</a>
+          <a href="service-digital.html">Digital Printing</a>
+          <a href="service-web.html">Website Designing</a>
+        </div>
+      </div>
+
+      <a href="graphic.html"><i class="fas fa-user-edit"></i> GraphicDesigner</a>
+      <a href="file-sepci.html"><i class="fas fa-file-alt"></i> FileSpecifications</a>
+      <a href="contact-us.html"><i class="fas fa-envelope"></i> Contact</a>
+      <button class="quote-btn">Get Quote</button>
+    </div>
+  </nav>
+<!-- File Specifications Section -->
+<section class="file-specs">
+  <div class="file-specs-container">
+    
+    
+    <!-- Right Side Content -->
+    <div class="file-specs-content">
+      <h2>📂 File Specifications</h2>
+      <p class="intro">Please follow the guidelines below to ensure your artwork is print-ready and of the highest quality.</p>
+      
+      <div class="spec-box">
+        <h3>📏 Safe Zone & File Types</h3>
+        <ul>
+          <li>Recommended Safe Zone: <strong>3mm inside</strong> from all edges</li>
+          <li>Accepted File Types: <strong>PDF or JPEG</strong></li>
+          <li>Resolution: <strong>300dpi (images), 600dpi (text saved as image)</strong></li>
+        </ul>
+      </div>
+      
+      <div class="spec-box">
+        <h3>🎨 Essentials</h3>
+        <ul>
+          <li>Colours must be <strong>CMYK only</strong> (no RGB)</li>
+          <li>All fonts must be embedded or converted to curves</li>
+          <li>Keep borders & text inside the safe zone</li>
+          <li>Logos should be supplied in <strong>vector format</strong> if possible</li>
+        </ul>
+      </div>
+      
+      <div class="spec-box">
+        <h3>📐 File Dimensions</h3>
+        <p>The file size must exactly match the final print size.</p>
+        <ul>
+          <li>A4 print → File must be set to A4</li>
+          <li>A5 print → File must be set to A5</li>
+          <li>No scaling or resizing allowed</li>
+        </ul>
+      </div>
+      
+      <div class="spec-box">
+        <h3>⚙️ General Instructions</h3>
+        <ul>
+          <li>Artwork must include the required bleed</li>
+          <li>Flatten all transparency effects</li>
+          <li>Correct overprint settings</li>
+          <li>Remove all colour profiles</li>
+          <li>Ensure images are high resolution</li>
+          <li>Delete registration marks & dielines</li>
+          <li>Crop marks (if used) must be outside bleed area</li>
+        </ul>
+      </div>
+      
+      <p class="contact">📧 For any queries, please email: 
+        <a href="mailto:Panmuregraphics@gmail.com">Panmuregraphics@gmail.com</a>
+      </p>
+    </div>
+    <!-- Left Side Image -->
+    <div class="file-specs-image">
+      <img src="IMAGES/WhatsApp Image 2025-08-11 at 10.55.51 AM.jpeg" alt="File Specs">
+    </div>
+    
+  </div>
+</section>
+
+<!-- CSS -->
+<style>
+.file-specs {
+  background: #f9f9ff;
+  padding: 80px 10%;
+  font-family: 'Poppins', sans-serif;
+  margin-top: 50px;
+}
+.file-specs-container {
+  display: flex;
+  align-items: flex-start;
+  gap: 50px;
+}
+.file-specs-image img {
+  width: 470px;
+  max-width: 100%;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(120, 60, 200, 0.2);
+}
+.file-specs-content {
+  flex: 1;
+}
+.file-specs h2 {
+  font-size: 32px;
+  color: #4b0082;
+  margin-bottom: 10px;
+}
+.intro {
+  font-size: 16px;
+  color: #555;
+  margin-bottom: 20px;
+}
+.spec-box {
+  background: #fff;
+  border-left: 6px solid #6a0dad;
+  padding: 20px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  box-shadow: 0 5px 15px rgba(106, 13, 173, 0.1);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.spec-box:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(106, 13, 173, 0.25);
+}
+.spec-box h3 {
+  font-size: 20px;
+  margin-bottom: 10px;
+  color: #333;
+}
+.spec-box ul {
+  margin: 0;
+  padding: 0 0 0 18px;
+}
+.spec-box li {
+  font-size: 15px;
+  color: #444;
+  margin-bottom: 6px;
+}
+.contact {
+  margin-top: 30px;
+  font-size: 16px;
+  color: #333;
+}
+.contact a {
+  color: #6a0dad;
+  font-weight: 600;
+  text-decoration: none;
+}
+.contact a:hover {
+  text-decoration: underline;
+}
+
+/* ✅ Responsive Design */
+@media (max-width: 992px) {
+  .file-specs {
+    padding: 50px 6%;
+  }
+  .file-specs-container {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+  .file-specs-image img {
+    width: 100%;
+    max-width: 350px;
+    margin-bottom: 25px;
+  }
+  .file-specs-content {
+    text-align: left;
+    width: 100%;
+  }
+}
+@media (max-width: 600px) {
+  .file-specs {
+    padding: 40px 20px;
+  }
+  .file-specs h2 {
+    font-size: 24px;
+  }
+  .spec-box h3 {
+    font-size: 18px;
+  }
+  .spec-box li {
+    font-size: 14px;
+  }
+}
+</style>
+
+
+
+<div class="marquee-container">
+  <div class="marquee">
+    <div class="marquee-content">
+      <span class="highlight">Creative Designs</span> ★ 
+      <span>Brand Identity</span> ★ 
+      <span class="highlight">Print & Graphics</span> ★ 
+      <span>UI/UX Magic</span> ★ 
+      <span class="highlight">Visual Storytelling</span> ★ 
+      <span>Modern Aesthetics</span> ★ 
+      <span class="highlight">Contact Now</span> ★ 
+      <span>+64 220239039 +64 223424041</span> 
+    </div>
+  </div>
+</div>
+
+
+
+
+<!-- Creative Footer with Purple Box Shadow Hover -->
+<footer class="creative-footer">
+  <div class="footer-container">
+    <!-- About -->
+    <div class="footer-card">
+      <h2>Print & Graphics Studio</h2>
+      <p>Transforming your ideas into stunning prints & designs. Creativity meets quality in every project.</p>
+      <div class="social-icons">
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+      <a href="#"><i class="fab fa-tiktok"></i></a>
+<a href="#"><i class="fab fa-whatsapp"></i></a>
+
+      </div>
+    </div>
+
+    <!-- Quick Links -->
+    <div class="footer-card">
+      <h3>Quick Links</h3>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Services</a></li>
+        <li><a href="#">Portfolio</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </div>
+
+    <!-- Services -->
+    <div class="footer-card">
+      <h3>Our Services</h3>
+      <ul>
+        <li>Business Cards</li>
+        <li>Logo Design</li>
+        <li>Banners & Posters</li>
+        <li>Brand Identity</li>
+      </ul>
+    </div>
+
+    <!-- Contact Info -->
+    <div class="footer-card">
+      <h3>Contact Info</h3>
+      <ul>
+        <li>📍  53 Queens Road, Auckland</li>
+        <li>📞 +64 220239039 | +64 223424041</li>
+        <li>✉️  panmuregraphics@gmail.com</li>
+        <li>🕒 Mon-Sat: 9:00 AM - 6:00 PM</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>&copy; 2025 Print & Graphics Studio. All Rights Reserved.</p>
+  </div>
+</footer>
+
+<script src="main script/slider.js"></script>
+<script src="main script/toggle.js"></script>
+</body>
+</html>

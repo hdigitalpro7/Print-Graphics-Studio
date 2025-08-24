@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Creative Modern Navbar</title>
+<link rel="stylesheet" href="main-css/nav.css">
+<link rel="stylesheet" href="main-css/marquee.css">
+<link rel="stylesheet" href="main-css/whychoose.css">
+<link rel="stylesheet" href="main-css/footer.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+ <!-- TOP INFO -->
+  <div class="top-info">
+    <div>
+      <a href="tel:+64220239039"><i class="fas fa-phone"></i> +64 220239039 | +64 223424041</a>
+      <a href="mailto:panmuregraphics@gmail.com"><i class="fas fa-envelope"></i> panmuregraphics@gmail.com</a>
+      <a href="#"><i class="fas fa-map-marker-alt"></i> 53 Queens Road, Auckland</a>
+    </div>
+    <div>
+      <a href="#"><i class="fab fa-facebook-f"></i></a>
+      <a href="#"><i class="fab fa-whatsapp"></i></a>
+      <a href="#"><i class="fab fa-instagram"></i></a>
+    </div>
+  </div>
+
+  <!-- NAVBAR -->
+  <nav>
+    <div class="logo">
+      <img src="IMAGES/fd.png" alt="Logo"> Print & Graphics Studio
+    </div>
+
+    <!-- TOGGLE BUTTON -->
+    <button id="toggleBtn" class="toggle-btn" onclick="toggleMenu()">
+      <i class="fas fa-bars"></i>
+    </button>
+
+    <div class="menu" id="menu">
+      <a href="index.html"><i class="fas fa-home"></i> Home</a>
+      <a href="about.html"><i class="fas fa-info-circle"></i> AboutUs</a>
+
+      <!-- DROPDOWN -->
+      <div class="dropdown">
+        <a href="javascript:void(0)" onclick="toggleDropdown(event)">
+          <i class="fas fa-cogs"></i> Services
+        </a>
+        <div class="dropdown-menu">
+          <a href="service-sign.html">All Signage</a>
+          <a href="service-graphic.html">Graphic Designing</a>
+          <a href="service-large.html">Large Printing</a>
+          <a href="service-digital.html">Digital Printing</a>
+          <a href="service-web.html">Website Designing</a>
+        </div>
+      </div>
+
+      <a href="graphic.html"><i class="fas fa-user-edit"></i> GraphicDesigner</a>
+      <a href="file-sepci.html"><i class="fas fa-file-alt"></i> FileSpecifications</a>
+      <a href="contact-us.html"><i class="fas fa-envelope"></i> Contact</a>
+      <button class="quote-btn">Get Quote</button>
+    </div>
+  </nav>
+<!-- Website Design Section -->
+<section class="website-section">
+  <div class="container">
+    <h2 class="section-title">Website Design</h2>
+    <p class="section-subtitle">Modern, creative & responsive websites tailored for your business success.</p>
+
+    <div class="website-grid">
+      <!-- Card 1 -->
+      <div class="website-card">
+        <img src="website-service-img/img1.jpeg" alt="Basic Website">
+        <h3>Basic Websites</h3>
+        <p>Clean and simple static websites, perfect for small businesses & startups.</p>
+        <button class="order-btn">Order Now</button>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="website-card">
+        <img src="website-service-img/img2.jpeg" alt="E-commerce Website">
+        <h3>E-commerce</h3>
+        <p>Powerful online stores with secure payment, cart & product management.</p>
+        <button class="order-btn">Order Now</button>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="website-card">
+        <img src="website-service-img/img3.jpeg" alt="Portfolio Website">
+        <h3>Portfolio Websites</h3>
+        <p>Showcase your work with stunning portfolio designs that attract clients.</p>
+        <button class="order-btn">Order Now</button>
+      </div>
+
+      <!-- Card 4 -->
+      <div class="website-card">
+        <img src="website-service-img/img4.jpeg" alt="Corporate Website">
+        <h3>Corporate Websites</h3>
+        <p>Professional, modern, and responsive websites for growing businesses.</p>
+        <button class="order-btn">Order Now</button>
+      </div>
+
+      <!-- Card 5 -->
+      <div class="website-card">
+        <img src="website-service-img/img5.jpeg" alt="Blog Website">
+        <h3>Blogs & News</h3>
+        <p>Creative blog layouts and news portals optimized for SEO & engagement.</p>
+        <button class="order-btn">Order Now</button>
+      </div>
+
+      <!-- Card 6 -->
+      <div class="website-card">
+        <img src="website-service-img/img6.jpeg" alt="Custom Website">
+        <h3>Custom Websites</h3>
+        <p>Fully customized solutions with unique UI/UX & advanced functionality.</p>
+        <button class="order-btn">Order Now</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CSS -->
+<style>
+.website-section {
+  background: #f9f9ff;
+  padding: 80px 10%;
+  text-align: center;
+  font-family: 'Poppins', sans-serif;
+  margin-top: 50px;
+}
+.section-title {
+  font-size: 40px;
+  font-weight: 700;
+  color: #101ea0;
+  margin-bottom: 10px;
+}
+.section-subtitle {
+  color: #666;
+  font-size: 18px;
+  margin-bottom: 40px;
+}
+.website-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 25px;
+}
+.website-card {
+  background: #fff;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 5px 18px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.website-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+.website-card h3 {
+  font-size: 22px;
+  margin: 15px 0 10px;
+  color: #333;
+}
+.website-card p {
+  font-size: 15px;
+  color: #666;
+  padding: 0 15px 15px;
+}
+.website-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+}
+.order-btn {
+  background: linear-gradient(135deg, #6a11cb, #2575fc);
+  color: #fff;
+  border: none;
+  padding: 12px 25px;
+  margin-bottom: 20px;
+  border-radius: 30px;
+  cursor: pointer;
+  font-size: 15px;
+  transition: all 0.3s ease;
+}
+.order-btn:hover {
+  background: linear-gradient(135deg, #2575fc, #6a11cb);
+  transform: scale(1.05);
+}
+</style>
+
+<div class="marquee-container">
+  <div class="marquee">
+    <div class="marquee-content">
+      <span class="highlight">Creative Designs</span> ★ 
+      <span>Brand Identity</span> ★ 
+      <span class="highlight">Print & Graphics</span> ★ 
+      <span>UI/UX Magic</span> ★ 
+      <span class="highlight">Visual Storytelling</span> ★ 
+      <span>Modern Aesthetics</span> ★ 
+      <span class="highlight">Contact Now</span> ★ 
+      <span>+64 220239039 +64 223424041</span> 
+    </div>
+  </div>
+</div>
+
+<!-- Creative Footer with Purple Box Shadow Hover -->
+<footer class="creative-footer">
+  <div class="footer-container">
+    <!-- About -->
+    <div class="footer-card">
+      <h2>Print & Graphics Studio</h2>
+      <p>Transforming your ideas into stunning prints & designs. Creativity meets quality in every project.</p>
+      <div class="social-icons">
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+      <a href="#"><i class="fab fa-tiktok"></i></a>
+<a href="#"><i class="fab fa-whatsapp"></i></a>
+
+      </div>
+    </div>
+
+    <!-- Quick Links -->
+    <div class="footer-card">
+      <h3>Quick Links</h3>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Services</a></li>
+        <li><a href="#">Portfolio</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </div>
+
+    <!-- Services -->
+    <div class="footer-card">
+      <h3>Our Services</h3>
+      <ul>
+        <li>Business Cards</li>
+        <li>Logo Design</li>
+        <li>Banners & Posters</li>
+        <li>Brand Identity</li>
+      </ul>
+    </div>
+
+    <!-- Contact Info -->
+    <div class="footer-card">
+      <h3>Contact Info</h3>
+      <ul>
+        <li>📍  53 Queens Road, Auckland</li>
+        <li>📞 +64 220239039 | +64 223424041</li>
+        <li>✉️  panmuregraphics@gmail.com</li>
+        <li>🕒 Mon-Sat: 9:00 AM - 6:00 PM</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>&copy; 2025 Print & Graphics Studio. All Rights Reserved.</p>
+  </div>
+</footer>
+
+<script src="main script/slider.js"></script>
+<script src="main script/toggle.js"></script>
+</body>
+</html>
