@@ -19,9 +19,9 @@
  <!-- TOP INFO -->
   <div class="top-info">
     <div>
-      <a href="tel:+64220239039"><i class="fas fa-phone"></i> +64 220239039 | +64 223424041</a>
+      <a href="tel:+64225444005"><i class="fas fa-phone"></i> +64 225444005</a>
       <a href="mailto:panmuregraphics@gmail.com"><i class="fas fa-envelope"></i> panmuregraphics@gmail.com</a>
-      <a href="#"><i class="fas fa-map-marker-alt"></i> 53 Queens Road, Auckland</a>
+      <a href="https://maps.app.goo.gl/xKHnnL8fH1qMng7a7"><i class="fas fa-map-marker-alt"></i> 53 Queens Road, Panmure, Auckland 1072, New Zealand</a>
     </div>
     <div>
       <a href="#"><i class="fab fa-facebook-f"></i></a>
@@ -30,41 +30,45 @@
     </div>
   </div>
 
-  <!-- NAVBAR -->
-  <nav>
-    <div class="logo">
-      <img src="IMAGES/fd.png" alt="Logo"> Print & Graphics Studio
+ <!-- NAVBAR -->
+<nav>
+  <div class="logo">
+    <img src="IMAGES/fd.png" alt="Logo">
+    <div class="logo-text">
+      <span class="main-text">Print & Graphics</span>
+      <span class="sub-text">Studio</span>
     </div>
+  </div>
 
-    <!-- TOGGLE BUTTON -->
-    <button id="toggleBtn" class="toggle-btn" onclick="toggleMenu()">
-      <i class="fas fa-bars"></i>
-    </button>
+  <!-- TOGGLE BUTTON -->
+  <button id="toggleBtn" class="toggle-btn" onclick="toggleMenu()">
+    <i class="fas fa-bars"></i>
+  </button>
 
-    <div class="menu" id="menu">
-      <a href="index.html"><i class="fas fa-home"></i> Home</a>
-      <a href="about.html"><i class="fas fa-info-circle"></i> AboutUs</a>
+  <div class="menu" id="menu">
+    <a href="index.html"><i class="fas fa-home"></i> Home</a>
+    <a href="about.html"><i class="fas fa-info-circle"></i> About Us</a>
 
-      <!-- DROPDOWN -->
-      <div class="dropdown">
-        <a href="javascript:void(0)" onclick="toggleDropdown(event)">
-          <i class="fas fa-cogs"></i> Services
-        </a>
-        <div class="dropdown-menu">
-          <a href="service-sign.html">All Signage</a>
-          <a href="service-graphic.html">Graphic Designing</a>
-          <a href="service-large.html">Large Printing</a>
-          <a href="service-digital.html">Digital Printing</a>
-          <a href="service-web.html">Website Designing</a>
-        </div>
+    <!-- DROPDOWN -->
+    <div class="dropdown">
+      <a href="javascript:void(0)" onclick="toggleDropdown(event)">
+        <i class="fas fa-cogs"></i> Services
+      </a>
+      <div class="dropdown-menu">
+        <a href="service-sign.html">All Signage</a>
+        <a href="service-graphic.html">Graphic Designing</a>
+        <a href="service-large.html">Large Printing</a>
+        <a href="service-digital.html">Digital Printing</a>
+        <a href="service-web.html">Website Designing</a>
       </div>
-
-      <a href="graphic.html"><i class="fas fa-user-edit"></i> GraphicDesigner</a>
-      <a href="file-sepci.html"><i class="fas fa-file-alt"></i> FileSpecifications</a>
-      <a href="contact-us.html"><i class="fas fa-envelope"></i> Contact</a>
-      <button class="quote-btn">Get Quote</button>
     </div>
-  </nav>
+
+    <a href="graphic.html"><i class="fas fa-user-edit"></i> Graphic Designer</a>
+    <a href="file-sepci.html"><i class="fas fa-file-alt"></i> FileSpecifications</a>
+    <a href="contact-us.html"><i class="fas fa-envelope"></i> Contact</a>
+    <a href="https://wa.me/+64225444005"><button class="quote-btn">Get Quote</button></a>
+  </div>
+</nav>
 
 <!-- HERO BANNER SLIDER -->
 <section class="hero-banner">
@@ -184,7 +188,7 @@
         <li> Shop & Window Signage</li>
         <li> Custom T-Shirts & Labels</li>
       </ul>
-      <a href="#services" class="about-btn">Discover More</a>
+      <a href="about.html" class="about-btn">Discover More</a>
     </div>
 
     <!-- Right Image -->
@@ -359,12 +363,17 @@
     <div class="help-card">
       <h3>Print & Graphics Studio</h3>
       <div class="help-buttons">
-        <a href="tel:+919876543210" class="call-btn"><i class="fas fa-phone-alt"></i> Call Now</a>
-        <a href="https://wa.me/919876543210" class="whatsapp-btn"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+        <a href="tel:+64225444005" class="call-btn"><i class="fas fa-phone-alt"></i> Call Now</a>
+        <a href="https://wa.me/+64225444005" class="whatsapp-btn"><i class="fab fa-whatsapp"></i> WhatsApp</a>
       </div>
       <p class="help-meta">
-        <i class="far fa-clock"></i> Mon–Sat, 10:00–19:00 <br>
-        <i class="far fa-envelope"></i> hello@yourstudio.com <br>
+        <i class="far fa-clock"></i> Mon – Fri: 10:00 AM – 6:00 PM
+ <br>
+ <i class="far fa-clock"></i> Saturday: 9:00 AM – 3:00 PM
+ <br>
+  <i class="far fa-clock"></i> Public Holidays: 9:00 AM – 6:00 PM
+ <br>
+        <i class="far fa-envelope"></i> panmuregraphics@gmail.com <br>
         Prefer a callback? Ping us on WhatsApp with your name & city.
       </p>
     </div>
@@ -393,7 +402,9 @@
       <ul>
         <li><a href="#">Home</a></li>
         <li><a href="#">Services</a></li>
-        <li><a href="#">Portfolio</a></li>
+        <li><a href="#">About Us</a></li>
+        <li><a href="#">Graphic Designer</a></li>
+        <li><a href="#">FileSpecifications</a></li>
         <li><a href="#">Contact</a></li>
       </ul>
     </div>
@@ -406,19 +417,26 @@
         <li>Logo Design</li>
         <li>Banners & Posters</li>
         <li>Brand Identity</li>
+       <li>Digital Printing</li>
+         <li>Large Printing</li>
       </ul>
     </div>
 
     <!-- Contact Info -->
-    <div class="footer-card">
-      <h3>Contact Info</h3>
-      <ul>
-        <li>📍  53 Queens Road, Auckland</li>
-        <li>📞 +64 220239039 | +64 223424041</li>
-        <li>✉️  panmuregraphics@gmail.com</li>
-        <li>🕒 Mon-Sat: 9:00 AM - 6:00 PM</li>
-      </ul>
-    </div>
+<div class="footer-card">
+  <h3>Contact Info</h3>
+  <ul>
+    <li>📍 53 Queens Road, Auckland</li>
+    <li>📞 +64 225444005</li>
+    <li>✉️ panmuregraphics@gmail.com</li>
+    <li>🕒 Business Hours:</li>
+    <li>Mon – Fri: 10:00 AM – 6:00 PM</li>
+    <li>Saturday: 9:00 AM – 3:00 PM</li>
+    <li>Sunday: Closed</li>
+    <li>Public Holidays: 9:00 AM – 6:00 PM</li>
+  </ul>
+</div>
+
   </div>
 
   <div class="footer-bottom">
