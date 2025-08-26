@@ -14,9 +14,9 @@
  <!-- TOP INFO -->
   <div class="top-info">
     <div>
-      <a href="tel:+64220239039"><i class="fas fa-phone"></i> +64 220239039 | +64 223424041</a>
+      <a href="tel:+64225444005"><i class="fas fa-phone"></i> +64 225444005</a>
       <a href="mailto:panmuregraphics@gmail.com"><i class="fas fa-envelope"></i> panmuregraphics@gmail.com</a>
-      <a href="#"><i class="fas fa-map-marker-alt"></i> 53 Queens Road, Auckland</a>
+      <a href="https://maps.app.goo.gl/xKHnnL8fH1qMng7a7"><i class="fas fa-map-marker-alt"></i> 53 Queens Road, Panmure, Auckland 1072, New Zealand</a>
     </div>
     <div>
       <a href="#"><i class="fab fa-facebook-f"></i></a>
@@ -25,53 +25,58 @@
     </div>
   </div>
 
-  <!-- NAVBAR -->
-  <nav>
-    <div class="logo">
-      <img src="../IMAGES/fd.png" alt="Logo"> Print & Graphics Studio
+ <!-- NAVBAR -->
+<nav>
+  <div class="logo">
+    <img src="IMAGES/fd.png" alt="Logo">
+    <div class="logo-text">
+      <span class="main-text">Print & Graphics</span>
+      <span class="sub-text">Studio</span>
     </div>
+  </div>
 
-    <!-- TOGGLE BUTTON -->
-    <button id="toggleBtn" class="toggle-btn" onclick="toggleMenu()">
-      <i class="fas fa-bars"></i>
-    </button>
+  <!-- TOGGLE BUTTON -->
+  <button id="toggleBtn" class="toggle-btn" onclick="toggleMenu()">
+    <i class="fas fa-bars"></i>
+  </button>
 
-    <div class="menu" id="menu">
-      <a href="index.html"><i class="fas fa-home"></i> Home</a>
-      <a href="about.html"><i class="fas fa-info-circle"></i> AboutUs</a>
+  <div class="menu" id="menu">
+    <a href="index.html"><i class="fas fa-home"></i> Home</a>
+    <a href="about.html"><i class="fas fa-info-circle"></i> About Us</a>
 
-      <!-- DROPDOWN -->
-      <div class="dropdown">
-        <a href="javascript:void(0)" onclick="toggleDropdown(event)">
-          <i class="fas fa-cogs"></i> Services
-        </a>
-        <div class="dropdown-menu">
-          <a href="service-sign.html">All Signage</a>
-          <a href="service-graphic.html">Graphic Designing</a>
-          <a href="service-large.html">Large Printing</a>
-          <a href="service-digital.html">Digital Printing</a>
-          <a href="service-web.html">Website Designing</a>
-        </div>
+    <!-- DROPDOWN -->
+    <div class="dropdown">
+      <a href="javascript:void(0)" onclick="toggleDropdown(event)">
+        <i class="fas fa-cogs"></i> Services
+      </a>
+      <div class="dropdown-menu">
+        <a href="service-sign.html">All Signage</a>
+        <a href="service-graphic.html">Graphic Designing</a>
+        <a href="service-large.html">Large Printing</a>
+        <a href="service-digital.html">Digital Printing</a>
+        <a href="service-web.html">Website Designing</a>
       </div>
-
-      <a href="graphic.html"><i class="fas fa-user-edit"></i> GraphicDesigner</a>
-      <a href="file-sepci.html"><i class="fas fa-file-alt"></i> FileSpecifications</a>
-      <a href="contact-us.html"><i class="fas fa-envelope"></i> Contact</a>
-      <button class="quote-btn">Get Quote</button>
     </div>
-  </nav>
- <!-- ✅ Product Section -->
+
+    <a href="graphic.html"><i class="fas fa-user-edit"></i> Graphic Designer</a>
+    <a href="file-sepci.html"><i class="fas fa-file-alt"></i> FileSpecifications</a>
+    <a href="contact-us.html"><i class="fas fa-envelope"></i> Contact</a>
+    <a href="https://wa.me/+64225444005"><button class="quote-btn">Get Quote</button></a>
+  </div>
+</nav>
+
+<!-- ✅ Product Section -->
 <section class="product-section">
   <div class="product-container">
 
     <!-- Left Image -->
     <div class="product-image">
-      <img src="../product-img/img3.jpeg" alt="Business Cards">
+      <img src="../product-img/img3.jpeg" alt="Business Cards" id="productImg">
     </div>
 
     <!-- Right Details -->
     <div class="product-details glass-card">
-      <h2 class="title">Business Cards <span>(Premium card)</span></h2>
+      <h2 class="title" id="productName">Business Cards <span>(Premium card)</span></h2>
       <p class="price" id="price">Print & Graphics Studio</p>
       <span class="stock in-stock">● In stock</span>
 
@@ -97,14 +102,9 @@
 
       <!-- Cart -->
       <div class="cart-controls">
-        <input type="number" id="itemCount" value="1" min="1">
-        <button class="btn buy-now" id="buyNow">Buy Now</button>
-      </div>
-
-      <!-- Wishlist -->
-      <a href="#" class="wishlist" id="wishlist">♡ Add to wishlist</a>
-
-      <p class="sku">SKU: <span>N/A</span></p>
+        <button class="btn buy-now" id="buyNow">Get Now</button>
+      </div> 
+      <br>
       <p class="categories">Categories: <a href="#">Business Cards</a></p>
     </div>
   </div>
@@ -122,121 +122,100 @@
   </div>
 </div>
 
-<!-- ✅ Billing Form Modal -->
-<div id="billingForm" class="modal">
-  <div class="modal-content glass-popup">
-    <h2>💳 Billing Information</h2>
-    <form>
-      <label>Full Name</label>
-      <input type="text" placeholder="Enter your name" required>
-      
-      <label>Email</label>
-      <input type="email" placeholder="example@mail.com" required>
-      
-      <label>Phone</label>
-      <input type="tel" placeholder="+91 9876543210" required>
-      
-      <label>Address</label>
-      <textarea placeholder="Your full address" required></textarea>
+<style>
+  /* ✅ Center Modal */
+  .modal {
+    display: none; 
+    position: fixed; 
+    z-index: 1000; 
+    left: 0; 
+    top: 0; 
+    width: 100%; 
+    height: 100%; 
+    background: rgba(0, 0, 0, 0.6); 
+    display: flex; 
+    justify-content: center; 
+    align-items: center; /* ✅ Center vertically */
+  }
+  .modal-content {
+    background: #fff; 
+    padding: 20px; 
+    border-radius: 12px; 
+    text-align: center; 
+    max-width: 400px; 
+    width: 90%;
+  }
+</style>
 
-      <button type="submit" class="btn buy-now">✅ Place Order</button>
-    </form>
-  </div>
-</div>
-
-<!-- ✅ JS -->
 <script>
-document.addEventListener("DOMContentLoaded", () => {
-  const typeBtns = document.querySelectorAll("#typeOptions .btn");
-  const qtyBtns = document.querySelectorAll("#quantityOptions .btn");
-  const buyNow = document.getElementById("buyNow");
-  const itemCount = document.getElementById("itemCount");
-  
+  const buyNowBtn = document.getElementById("buyNow");
   const orderModal = document.getElementById("orderModal");
-  const billingForm = document.getElementById("billingForm");
   const orderDetails = document.getElementById("orderDetails");
-  const continueOrder = document.getElementById("continueOrder");
   const closeModal = document.getElementById("closeModal");
+  const continueOrder = document.getElementById("continueOrder");
 
   let selectedType = "Single Sided";
   let selectedQty = "100";
-  let orderSummary = "";
 
-  // Handle Type Selection
-  typeBtns.forEach(btn => {
+  // Handle type selection
+  document.querySelectorAll("#typeOptions .btn").forEach(btn => {
     btn.addEventListener("click", () => {
-      typeBtns.forEach(b => b.classList.remove("active"));
+      document.querySelectorAll("#typeOptions .btn").forEach(b => b.classList.remove("active"));
       btn.classList.add("active");
       selectedType = btn.getAttribute("data-type");
     });
   });
 
-  // Handle Quantity Selection
-  qtyBtns.forEach(btn => {
+  // Handle quantity selection
+  document.querySelectorAll("#quantityOptions .btn").forEach(btn => {
     btn.addEventListener("click", () => {
-      qtyBtns.forEach(b => b.classList.remove("active"));
+      document.querySelectorAll("#quantityOptions .btn").forEach(b => b.classList.remove("active"));
       btn.classList.add("active");
       selectedQty = btn.getAttribute("data-qty");
     });
   });
 
-  // Buy Now Action
-  buyNow.addEventListener("click", () => {
-    let count = itemCount.value;
-    orderSummary = `
-    🛒 Order Details  
-    ➤ Product: Business Cards  
-    ➤ Type: ${selectedType}  
-    ➤ Quantity: ${selectedQty}  
-    ➤ Items: ${count}
+  // Show modal on Buy Now
+  buyNowBtn.addEventListener("click", () => {
+    const productName = document.getElementById("productName").innerText;
+    orderDetails.innerHTML = `
+      <strong>Product:</strong> ${productName}<br>
+      <strong>Type:</strong> ${selectedType}<br>
+      <strong>Quantity:</strong> ${selectedQty}
     `;
-    orderDetails.innerHTML = orderSummary.replace(/\n/g, "<br>");
-    orderModal.style.display = "flex";
+    orderModal.style.display = "flex"; // ✅ Show modal in center
   });
 
-  // Continue to Billing
-  continueOrder.addEventListener("click", () => {
-    orderModal.style.display = "none";
-    billingForm.style.display = "flex";
-  });
-
-  // Close Modal
+  // Close modal
   closeModal.addEventListener("click", () => {
     orderModal.style.display = "none";
   });
 
-  // Close on Outside Click
-  window.addEventListener("click", (e) => {
-    if (e.target === orderModal) orderModal.style.display = "none";
-    if (e.target === billingForm) billingForm.style.display = "none";
+  // Continue to WhatsApp
+  continueOrder.addEventListener("click", () => {
+    const productName = document.getElementById("productName").innerText;
+    const phone = "64225444005"; // ✅ Your WhatsApp number
+
+    let message = `🛒 New Order Request\n\n` +
+                  `📦 Product: ${productName}\n` +
+                  `📑 Type: ${selectedType}\n` +
+                  `🔢 Quantity: ${selectedQty}\n` +
+                  `✅ Please confirm availability and pricing.`;
+
+    let url = `https://wa.me/${phone}?text=${encodeURIComponent(message)}`;
+
+    // ✅ Desktop fallback for WhatsApp Web
+    if (/Windows|Mac/i.test(navigator.userAgent)) {
+      url = `https://web.whatsapp.com/send?phone=${phone}&text=${encodeURIComponent(message)}`;
+    }
+
+    window.open(url, "_blank");
+    orderModal.style.display = "none";
   });
-
-  // Handle Billing Form Submit
-  const form = billingForm.querySelector("form");
-  form.addEventListener("submit", (e) => {
-    e.preventDefault();
-
-    const name = form.querySelector("input[type=text]").value;
-    const email = form.querySelector("input[type=email]").value;
-    const phone = form.querySelector("input[type=tel]").value;
-    const address = form.querySelector("textarea").value;
-
-    const finalMessage = `${orderSummary}
-
-    👤 Billing Info  
-    ➤ Name: ${name}  
-    ➤ Email: ${email}  
-    ➤ Phone: ${phone}  
-    ➤ Address: ${address}`;
-
-    // ✅ Apna WhatsApp number (country code ke sath)
-    const phoneNumber = "919779326242"; 
-
-    const whatsappURL = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(finalMessage)}`;
-    window.open(whatsappURL, "_blank");
-  });
-});
 </script>
+
+
+
 <style>
   /* ===========================
    Product Section Layout

@@ -62,7 +62,9 @@
 <section class="all-products">
 
   <div class="product-container">
-    <div class="product-image"><img src="../digital-service-img/img1.jpeg" alt="Business Cards 350 GSM"></div>
+    <div class="product-image">
+      <img src="../digital-service-img/img1.jpeg" alt="Business Cards 350 GSM">
+    </div>
     <div class="glass-card">
       <h2 class="title">Business Cards (350 GSM Paper)</h2>
       <p class="description">Thick and durable cards perfect for professional use. Ideal for corporate meetings and networking events.</p>
@@ -72,27 +74,9 @@
   </div>
 
   <div class="product-container">
-    <div class="product-image"><img src="../product-img/img1.jpeg" alt="Glossy Finish Business Cards"></div>
-    <div class="glass-card">
-      <h2 class="title">Business Cards (Glossy Finish)</h2>
-      <p class="description">Shiny glossy finish for a premium look. Perfect for creative professionals and designers.</p>
-      <p class="features">• Glossy coated surface<br>• Vibrant color reproduction<br>• Ideal for showcasing logos and graphics</p>
-      <a href="../product/buy2.html" class="btn">Click Now</a>
+    <div class="product-image">
+      <img src="../product-img/img3.jpeg" alt="Premium Business Cards">
     </div>
-  </div>
-
-  <div class="product-container">
-    <div class="product-image"><img src="../product-img/img2.jpeg" alt="Matte Finish Business Cards"></div>
-    <div class="glass-card">
-      <h2 class="title">Business Cards (Matte Finish)</h2>
-      <p class="description">Smooth matte finish for a classy and subtle impression. Great for formal business presentations.</p>
-      <p class="features">• Non-reflective matte coating<br>• Professional look and feel<br>• Easy to write on</p>
-      <a href="../product/buy3.html" class="btn">Click Now</a>
-    </div>
-  </div>
-
-  <div class="product-container">
-    <div class="product-image"><img src="../product-img/img3.jpeg" alt="Premium Business Cards"></div>
     <div class="glass-card">
       <h2 class="title">Business Cards (Premium)</h2>
       <p class="description">Luxury cards with elegant texture. Make a strong impression at networking events and conferences.</p>
@@ -100,11 +84,14 @@
       <a href="../product/buy4.html" class="btn">Click Now</a>
     </div>
   </div>
+
 </section>
+
 <style>
 body {
   font-family: 'Poppins', sans-serif;
-  margin:0; padding:0;
+  margin: 0; 
+  padding: 0;
   background: #f5f5f5;
   color: #333;
 }
@@ -115,25 +102,25 @@ body {
   flex-wrap: wrap;
   justify-content: center;
   gap: 40px;
-  padding: 60px 20px;
+  padding: 20px 20px;
   margin-top: 50px;
 }
 
 /* Product Card */
 .product-container {
   background: #ffffff;
-  border-radius: 25px;
+  border-radius: 20px;
   overflow: hidden;
-  max-width: 300px;
+  width: 100px;
   flex: 1 1 280px;
   text-align: center;
   position: relative;
-  transition: 0.5s;
-  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
 }
 .product-container:hover {
   transform: translateY(-10px) scale(1.03);
-  box-shadow: 0 20px 40px rgba(102, 126, 234,0.4), 0 20px 40px rgba(118, 75, 162,0.4);
+  box-shadow: 0 20px 40px rgba(102, 126, 234,0.4), 0 20px 40px rgba(118, 75, 162,0.3);
 }
 
 .product-image {
@@ -143,11 +130,11 @@ body {
   width: 100%;
   height: 220px;
   object-fit: cover;
-  transition: 0.5s;
+  transition: transform 0.5s ease;
   border-bottom: 2px solid #667eea;
 }
 .product-image img:hover {
-  transform: scale(1.1) rotate(1deg);
+  transform: scale(1.1) rotate(2deg);
 }
 
 .glass-card {
@@ -155,59 +142,75 @@ body {
 }
 
 .title {
-  font-size: 22px;
+  font-size: 20px;
   font-weight: 700;
   background: linear-gradient(90deg,#667eea,#764ba2);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
-  margin-bottom: 10px;
+  margin-bottom: 12px;
 }
 
 .description {
   font-size: 14px;
   color: #555;
-  margin-bottom: 10px;
-  line-height: 1.5;
+  margin-bottom: 12px;
+  line-height: 1.6;
 }
 
 .features {
   font-size: 13px;
-  color: #777;
+  color: #666;
   margin-bottom: 20px;
   text-align: left;
+  line-height: 1.5;
+  text-align: center;
 }
 
 .btn {
   padding: 12px 25px;
-  border:none;
+  border: none;
   border-radius: 50px;
   cursor: pointer;
-  font-weight:600;
+  font-weight: 600;
   background: linear-gradient(90deg,#667eea,#764ba2);
-  color:#fff;
+  color: #fff;
   text-decoration: none;
   display: inline-block;
-  transition: 0.4s;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
   box-shadow: 0 5px 15px rgba(102, 126, 234,0.5);
 }
 .btn:hover {
   transform: scale(1.1);
-  box-shadow: 0 8px 25px rgba(102, 126, 234,0.8), 0 8px 25px rgba(118, 75, 162,0.5);
+  box-shadow: 0 8px 25px rgba(102, 126, 234,0.7), 0 8px 25px rgba(118, 75, 162,0.5);
+}
+.all-products {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 40px;
+  padding: 60px 40px;   /* ⬅️ increased side padding */
+  margin: 50px auto 0 auto;
+  max-width: 1200px;    /* ⬅️ keeps content centered */
 }
 
 /* Responsive */
-@media(max-width: 900px) {
+@media (max-width: 900px) {
   .all-products {
     gap: 30px;
   }
 }
-@media(max-width: 600px) {
+@media (max-width: 600px) {
   .all-products {
     flex-direction: column;
     align-items: center;
+    padding: 30px 15px;
+  }
+  .product-container {
+    max-width: 100%;
   }
 }
 </style>
+
 
 <div class="marquee-container">
   <div class="marquee">

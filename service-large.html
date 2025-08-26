@@ -12,7 +12,7 @@
 </head>
 <body>
 
-    <!-- TOP INFO -->
+     <!-- TOP INFO -->
   <div class="top-info">
     <div>
       <a href="tel:+64225444005"><i class="fas fa-phone"></i> +64 225444005</a>
@@ -78,46 +78,67 @@
         <img src="largeprint-service-img/img1.jpeg" alt="Banners">
         <h3>Banners</h3>
         <p>Durable and vibrant banners perfect for promotions, events, and displays.</p>
-        <button class="order-btn">Order Now</button>
+        <button class="order-btn" data-service="Banners">Order Now</button>
       </div>
       
       <div class="print-card">
         <img src="largeprint-service-img/img2.jpeg" alt="Pull-up Banners">
         <h3>Pull-up Banners</h3>
         <p>Portable and professional pull-up banners ideal for exhibitions & presentations.</p>
-        <button class="order-btn">Order Now</button>
+        <button class="order-btn" data-service="Pull-up Banners">Order Now</button>
       </div>
       
       <div class="print-card">
         <img src="largeprint-service-img/img3.jpeg" alt="Poster">
         <h3>Poster</h3>
         <p>Eye-catching posters designed for indoor and outdoor advertising.</p>
-        <button class="order-btn">Order Now</button>
+        <button class="order-btn" data-service="Poster">Order Now</button>
       </div>
       
       <div class="print-card">
         <img src="largeprint-service-img/img4.jpeg" alt="Canvas">
         <h3>Canvas</h3>
         <p>Premium quality canvas prints to bring your designs to life.</p>
-        <button class="order-btn">Order Now</button>
+        <button class="order-btn" data-service="Canvas">Order Now</button>
       </div>
       
       <div class="print-card">
         <img src="largeprint-service-img/img5.jpeg" alt="Flags">
         <h3>Flags</h3>
         <p>Custom printed flags for events, promotions, and branding.</p>
-        <button class="order-btn">Order Now</button>
+        <button class="order-btn" data-service="Flags">Order Now</button>
       </div>
       
       <div class="print-card">
         <img src="largeprint-service-img/img6.jpeg" alt="Laminations">
         <h3>Laminations</h3>
         <p>Protect your prints with high-quality glossy or matte laminations.</p>
-        <button class="order-btn">Order Now</button>
+        <button class="order-btn" data-service="Laminations">Order Now</button>
       </div>
     </div>
   </div>
 </section>
+
+<!-- WhatsApp Integration -->
+<script>
+  document.querySelectorAll(".order-btn").forEach(btn => {
+    btn.addEventListener("click", () => {
+      let service = btn.getAttribute("data-service"); 
+      let phone = "64225444005"; // ✅ आपका नंबर बिना + और स्पेस के
+      let message = `Hello, I am interested in ordering ${service}. Please share more details.`; 
+      
+      // ✅ Mobile + Desktop दोनों पर काम करेगा
+      let url = `https://api.whatsapp.com/send?phone=${phone}&text=${encodeURIComponent(message)}`;
+
+      // ✅ Desktop Web के लिए fallback
+      if (navigator.userAgent.includes("Windows") || navigator.userAgent.includes("Mac")) {
+        url = `https://web.whatsapp.com/send?phone=${phone}&text=${encodeURIComponent(message)}`;
+      }
+
+      window.open(url, "_blank");
+    });
+  });
+</script>
 
 <!-- CSS -->
 <style>

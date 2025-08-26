@@ -15,9 +15,9 @@
  <!-- TOP INFO -->
   <div class="top-info">
     <div>
-      <a href="tel:+64220239039"><i class="fas fa-phone"></i> +64 220239039 | +64 223424041</a>
+      <a href="tel:+64225444005"><i class="fas fa-phone"></i> +64 225444005</a>
       <a href="mailto:panmuregraphics@gmail.com"><i class="fas fa-envelope"></i> panmuregraphics@gmail.com</a>
-      <a href="#"><i class="fas fa-map-marker-alt"></i> 53 Queens Road, Auckland</a>
+      <a href="https://maps.app.goo.gl/xKHnnL8fH1qMng7a7"><i class="fas fa-map-marker-alt"></i> 53 Queens Road, Panmure, Auckland 1072, New Zealand</a>
     </div>
     <div>
       <a href="#"><i class="fab fa-facebook-f"></i></a>
@@ -26,41 +26,45 @@
     </div>
   </div>
 
-  <!-- NAVBAR -->
-  <nav>
-    <div class="logo">
-      <img src="IMAGES/fd.png" alt="Logo"> Print & Graphics Studio
+ <!-- NAVBAR -->
+<nav>
+  <div class="logo">
+    <img src="IMAGES/fd.png" alt="Logo">
+    <div class="logo-text">
+      <span class="main-text">Print & Graphics</span>
+      <span class="sub-text">Studio</span>
     </div>
+  </div>
 
-    <!-- TOGGLE BUTTON -->
-    <button id="toggleBtn" class="toggle-btn" onclick="toggleMenu()">
-      <i class="fas fa-bars"></i>
-    </button>
+  <!-- TOGGLE BUTTON -->
+  <button id="toggleBtn" class="toggle-btn" onclick="toggleMenu()">
+    <i class="fas fa-bars"></i>
+  </button>
 
-    <div class="menu" id="menu">
-      <a href="index.html"><i class="fas fa-home"></i> Home</a>
-      <a href="about.html"><i class="fas fa-info-circle"></i> AboutUs</a>
+  <div class="menu" id="menu">
+    <a href="index.html"><i class="fas fa-home"></i> Home</a>
+    <a href="about.html"><i class="fas fa-info-circle"></i> About Us</a>
 
-      <!-- DROPDOWN -->
-      <div class="dropdown">
-        <a href="javascript:void(0)" onclick="toggleDropdown(event)">
-          <i class="fas fa-cogs"></i> Services
-        </a>
-        <div class="dropdown-menu">
-          <a href="service-sign.html">All Signage</a>
-          <a href="service-graphic.html">Graphic Designing</a>
-          <a href="service-large.html">Large Printing</a>
-          <a href="service-digital.html">Digital Printing</a>
-          <a href="service-web.html">Website Designing</a>
-        </div>
+    <!-- DROPDOWN -->
+    <div class="dropdown">
+      <a href="javascript:void(0)" onclick="toggleDropdown(event)">
+        <i class="fas fa-cogs"></i> Services
+      </a>
+      <div class="dropdown-menu">
+        <a href="service-sign.html">All Signage</a>
+        <a href="service-graphic.html">Graphic Designing</a>
+        <a href="service-large.html">Large Printing</a>
+        <a href="service-digital.html">Digital Printing</a>
+        <a href="service-web.html">Website Designing</a>
       </div>
-
-      <a href="graphic.html"><i class="fas fa-user-edit"></i> GraphicDesigner</a>
-      <a href="file-sepci.html"><i class="fas fa-file-alt"></i> FileSpecifications</a>
-      <a href="contact-us.html"><i class="fas fa-envelope"></i> Contact</a>
-      <button class="quote-btn">Get Quote</button>
     </div>
-  </nav>
+
+    <a href="graphic.html"><i class="fas fa-user-edit"></i> Graphic Designer</a>
+    <a href="file-sepci.html"><i class="fas fa-file-alt"></i> FileSpecifications</a>
+    <a href="contact-us.html"><i class="fas fa-envelope"></i> Contact</a>
+    <a href="https://wa.me/+64225444005"><button class="quote-btn">Get Quote</button></a>
+  </div>
+</nav>
 <!-- Website Design Section -->
 <section class="website-section">
   <div class="container">
@@ -73,7 +77,7 @@
         <img src="website-service-img/img1.jpeg" alt="Basic Website">
         <h3>Basic Websites</h3>
         <p>Clean and simple static websites, perfect for small businesses & startups.</p>
-        <button class="order-btn">Order Now</button>
+        <button class="order-btn" data-service="Basic Website">Order Now</button>
       </div>
 
       <!-- Card 2 -->
@@ -81,7 +85,7 @@
         <img src="website-service-img/img2.jpeg" alt="E-commerce Website">
         <h3>E-commerce</h3>
         <p>Powerful online stores with secure payment, cart & product management.</p>
-        <button class="order-btn">Order Now</button>
+        <button class="order-btn" data-service="E-commerce Website">Order Now</button>
       </div>
 
       <!-- Card 3 -->
@@ -89,7 +93,7 @@
         <img src="website-service-img/img3.jpeg" alt="Portfolio Website">
         <h3>Portfolio Websites</h3>
         <p>Showcase your work with stunning portfolio designs that attract clients.</p>
-        <button class="order-btn">Order Now</button>
+        <button class="order-btn" data-service="Portfolio Website">Order Now</button>
       </div>
 
       <!-- Card 4 -->
@@ -97,7 +101,7 @@
         <img src="website-service-img/img4.jpeg" alt="Corporate Website">
         <h3>Corporate Websites</h3>
         <p>Professional, modern, and responsive websites for growing businesses.</p>
-        <button class="order-btn">Order Now</button>
+        <button class="order-btn" data-service="Corporate Website">Order Now</button>
       </div>
 
       <!-- Card 5 -->
@@ -105,7 +109,7 @@
         <img src="website-service-img/img5.jpeg" alt="Blog Website">
         <h3>Blogs & News</h3>
         <p>Creative blog layouts and news portals optimized for SEO & engagement.</p>
-        <button class="order-btn">Order Now</button>
+        <button class="order-btn" data-service="Blog & News Website">Order Now</button>
       </div>
 
       <!-- Card 6 -->
@@ -113,11 +117,32 @@
         <img src="website-service-img/img6.jpeg" alt="Custom Website">
         <h3>Custom Websites</h3>
         <p>Fully customized solutions with unique UI/UX & advanced functionality.</p>
-        <button class="order-btn">Order Now</button>
+        <button class="order-btn" data-service="Custom Website">Order Now</button>
       </div>
     </div>
   </div>
 </section>
+<script>
+  document.querySelectorAll(".order-btn").forEach(btn => {
+    btn.addEventListener("click", () => {
+      let service = btn.getAttribute("data-service"); 
+      let phone = "+64225444005"; // आपका नंबर सही फॉर्मेट में
+      let message = `Hello, I am interested in ordering a ${service}. Please share more details.`; 
+      
+      // ✅ Mobile + Desktop दोनों पर काम करेगा
+      let url = `https://api.whatsapp.com/send?phone=${phone}&text=${encodeURIComponent(message)}`;
+
+      // ✅ Desktop Web के लिए fallback
+      if (navigator.userAgent.includes("Windows") || navigator.userAgent.includes("Mac")) {
+        url = `https://web.whatsapp.com/send?phone=${phone}&text=${encodeURIComponent(message)}`;
+      }
+
+      window.open(url, "_blank");
+    });
+  });
+</script>
+
+
 
 <!-- CSS -->
 <style>

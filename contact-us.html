@@ -90,36 +90,46 @@
         </div>    
 
       </div>
-   <!-- Right Form -->
-      <div class="contact-form">
-        <h3>Send a Message</h3>
-        <form id="whatsappForm">
-          <input type="text" id="name" placeholder="Your Name" required>
-          <input type="email" id="email" placeholder="Your Email" required>
-          <input type="text" id="subject" placeholder="Subject">
-          <textarea id="message" placeholder="Your Message" required></textarea>
-          <button type="submit">Send on WhatsApp</button>
-        </form>
-      </div>
-      <script>
+  <!-- Right Form -->
+<div class="contact-form">
+  <h3>Send a Message</h3>
+  <form id="whatsappForm">
+    <input type="text" id="name" placeholder="Your Name" required>
+    <input type="email" id="email" placeholder="Your Email" required>
+    <input type="tel" id="phone" placeholder="Phone Number" pattern="[0-9]{10}" required>
+    <textarea id="message" placeholder="Your Message" required></textarea>
+    <button type="submit">Send on WhatsApp</button>
+  </form>
+</div>
+
+<script>
   document.getElementById("whatsappForm").addEventListener("submit", function(e) {
     e.preventDefault();
 
     let name = document.getElementById("name").value;
     let email = document.getElementById("email").value;
-    let subject = document.getElementById("subject").value;
+    let phone = document.getElementById("phone").value; // ✅ subject ki jagah phone
     let message = document.getElementById("message").value;
 
-    let phone = "+64225444005"; // apna WhatsApp number yahan daalo
+    let phoneNumber = "64225444005"; // ✅ Apna WhatsApp number (without + sign)
 
-    let whatsappMessage = 
-      "New Contact Form Submission:%0A" +
-      "👤 Name: " + name + "%0A" +
-      "📧 Email: " + email + "%0A" +
-      "📝 Subject: " + subject + "%0A" +
-      "💬 Message: " + message;
+    let encodedMessage = encodeURIComponent(
+      "📩 New Contact Form Submission:\n\n" +
+      "👤 Name: " + name + "\n" +
+      "📧 Email: " + email + "\n" +
+      "📞 Phone: " + phone + "\n" +   // ✅ phone number show hoga
+      "💬 Message: " + message
+    );
 
-    window.open("https://wa.me/" + phone + "?text=" + whatsappMessage, "_blank");
+    // ✅ Universal WhatsApp link
+    let whatsappURL = "https://wa.me/" + phoneNumber + "?text=" + encodedMessage;
+
+    // ✅ Desktop (WhatsApp Web) & Mobile Auto Open
+    if (/Windows|Mac/i.test(navigator.userAgent)) {
+      whatsappURL = "https://web.whatsapp.com/send?phone=" + phoneNumber + "&text=" + encodedMessage;
+    }
+
+    window.open(whatsappURL, "_blank");
   });
 </script>
 

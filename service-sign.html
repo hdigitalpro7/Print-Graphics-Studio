@@ -65,8 +65,7 @@
     <a href="https://wa.me/+64225444005"><button class="quote-btn">Get Quote</button></a>
   </div>
 </nav>
-
- <!-- Signage Section - Fresh Creative Layout -->
+<!-- Signage Section - Fresh Creative Layout -->
 <section class="signage-section">
   <div class="container">
     <h2 class="section-title">Our Signage Solutions</h2>
@@ -82,7 +81,7 @@
         <div class="signage-content">
           <h3>Shop Signs</h3>
           <p>Attractive shopfront signs designed to grab attention and reflect your brand identity.</p>
-          <a href="../product/product1.html" class="order-btn">Order Now</a>
+          <a href="#" class="order-btn" data-service="Shop Signs">Order Now</a>
         </div>
       </div>
 
@@ -94,19 +93,19 @@
         <div class="signage-content">
           <h3>Window Signs</h3>
           <p>Creative window graphics that showcase offers and enhance store visibility.</p>
-          <a href="../product/product2.html" class="order-btn">Order Now</a>
+          <a href="#" class="order-btn" data-service="Window Signs">Order Now</a>
         </div>
       </div>
 
       <!-- Card 3 -->
       <div class="signage-card">
         <div class="signage-img">
-          <img src="sign-img-sercie1/img3.jpeg" alt="Foothpath Signs">
+          <img src="sign-img-sercie1/img3.jpeg" alt="Footpath Signs">
         </div>
         <div class="signage-content">
-          <h3>Foothpath Signs</h3>
+          <h3>Footpath Signs</h3>
           <p>Portable signs to attract pedestrians and bring more customers inside.</p>
-          <a href="../product/produc3.html" class="order-btn">Order Now</a>
+          <a href="#" class="order-btn" data-service="Footpath Signs">Order Now</a>
         </div>
       </div>
 
@@ -118,7 +117,7 @@
         <div class="signage-content">
           <h3>Corflute Signs</h3>
           <p>Durable and affordable temporary signage for promotions and events.</p>
-          <a href="../product/produc4.html" class="order-btn">Order Now</a>
+          <a href="#" class="order-btn" data-service="Corflute Signs">Order Now</a>
         </div>
       </div>
 
@@ -130,19 +129,19 @@
         <div class="signage-content">
           <h3>Vehicle Signs</h3>
           <p>Transform your vehicle into a moving advertisement with our vinyl wraps.</p>
-          <a href="#" class="order-btn">Order Now</a>
+          <a href="#" class="order-btn" data-service="Vehicle Signs">Order Now</a>
         </div>
       </div>
 
       <!-- Card 6 -->
       <div class="signage-card">
         <div class="signage-img">
-          <img src="sign-img-sercie1/img6.jpeg" alt="Price Board">
+          <img src="sign-img-sercie1/img6.jpeg" alt="Price Boards">
         </div>
         <div class="signage-content">
           <h3>Price Boards</h3>
           <p>Clear, professional price boards that help customers make quick choices.</p>
-          <a href="#" class="order-btn">Order Now</a>
+          <a href="#" class="order-btn" data-service="Price Boards">Order Now</a>
         </div>
       </div>
 
@@ -154,13 +153,36 @@
         <div class="signage-content">
           <h3>3D Signage</h3>
           <p>Modern 3D signage that gives your business a premium, standout look.</p>
-          <a href="#" class="order-btn">Order Now</a>
+          <a href="#" class="order-btn" data-service="3D Signage">Order Now</a>
         </div>
       </div>
 
     </div>
   </div>
 </section>
+
+<!-- WhatsApp Integration -->
+<script>
+  document.querySelectorAll(".order-btn").forEach(btn => {
+    btn.addEventListener("click", (e) => {
+      e.preventDefault();
+
+      let service = btn.getAttribute("data-service"); 
+      let phone = "64225444005"; // ✅ Your WhatsApp number without + or spaces
+      let message = `Hello, I am interested in ordering ${service}. Please share more details.`; 
+
+      let url = `https://wa.me/${phone}?text=${encodeURIComponent(message)}`;
+
+      // ✅ Desktop fallback for WhatsApp Web
+      if (/Windows|Mac/i.test(navigator.userAgent)) {
+        url = `https://web.whatsapp.com/send?phone=${phone}&text=${encodeURIComponent(message)}`;
+      }
+
+      window.open(url, "_blank");
+    });
+  });
+</script>
+
 
 <!-- CSS -->
 <style>

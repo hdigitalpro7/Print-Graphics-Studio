@@ -65,7 +65,6 @@
     <a href="https://wa.me/+64225444005"><button class="quote-btn">Get Quote</button></a>
   </div>
 </nav>
-
 <!-- DIGITAL PRINTING SECTION -->
 <section class="digital-printing">
   <div class="container">
@@ -79,61 +78,93 @@
         <img src="digital-service-img/img1.jpeg" alt="Business Cards">
         <h3>Business Cards</h3>
         <p>Make a lasting first impression with premium-quality business cards.</p>
-        <a href="../product-cart/product1.html"><button class="order-btn">Order Now</button></a>
+          <a href="../product-cart/product1.html" class="btn">Order Now</a>
+          <style>
+            .btn {
+ display: inline-block;
+  background: linear-gradient(135deg, #7b2ff7, #000000);
+  color: #fff;
+  padding: 10px 18px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+.btn:hover {
+  transform: scale(1.1);
+  box-shadow: 0 8px 25px rgba(102, 126, 234,0.8), 0 8px 25px rgba(118, 75, 162,0.5);
+}
+
+          </style>
       </div>
       
       <div class="print-card">
         <img src="digital-service-img/img2.jpeg" alt="Flyers">
         <h3>Flyers</h3>
         <p>Creative flyers to spread your message effectively with style.</p>
-        <button class="order-btn">Order Now</button>
+        <button class="order-btn" data-service="Flyers">Order Now</button>
       </div>
       
       <div class="print-card">
         <img src="digital-service-img/img3.jpeg" alt="Brochures">
         <h3>Brochures</h3>
         <p>Professional brochures designed to showcase your products & services.</p>
-        <button class="order-btn">Order Now</button>
+        <button class="order-btn" data-service="Brochures">Order Now</button>
       </div>
       
       <div class="print-card">
         <img src="digital-service-img/img4.jpeg" alt="Labels">
         <h3>Labels</h3>
         <p>Custom labels perfect for packaging, branding, and promotions.</p>
-        <button class="order-btn">Order Now</button>
+        <button class="order-btn" data-service="Labels">Order Now</button>
       </div>
       
       <div class="print-card">
         <img src="digital-service-img/img5.jpeg" alt="Invitation Cards">
         <h3>Invitation Cards</h3>
         <p>Beautifully crafted invitations for weddings, birthdays, and events.</p>
-        <button class="order-btn">Order Now</button>
+        <button class="order-btn" data-service="Invitation Cards">Order Now</button>
       </div>
       
       <div class="print-card">
         <img src="digital-service-img/img6.jpeg" alt="Book Binding">
         <h3>Book Binding</h3>
         <p>Strong, elegant book binding solutions for professional finishing.</p>
-        <button class="order-btn">Order Now</button>
+        <button class="order-btn" data-service="Book Binding">Order Now</button>
       </div>
       
       <div class="print-card">
         <img src="digital-service-img/img7.jpeg" alt="Booklets">
         <h3>Booklets</h3>
         <p>Compact booklets to showcase your catalog, profiles, or event guides.</p>
-        <button class="order-btn">Order Now</button>
+        <button class="order-btn" data-service="Booklets">Order Now</button>
       </div>
-
-      <div class="print-card">
-        <img src="digital-service-img/img8.jpeg" alt="Calendars">
-        <h3>Calendars</h3>
-        <p>Custom calendars for corporate branding or personal gifts.</p>
-        <button class="order-btn">Order Now</button>
-      </div> 
-      
     </div>
   </div>
 </section>
+
+<!-- WhatsApp Integration -->
+<script>
+  document.querySelectorAll(".order-btn").forEach(btn => {
+    btn.addEventListener("click", (e) => {
+      e.preventDefault();
+
+      let service = btn.getAttribute("data-service"); 
+      let phone = "64225444005"; // ✅ Your WhatsApp number without + or spaces
+      let message = `Hello, I am interested in ordering ${service}. Please share more details.`; 
+
+      let url = `https://wa.me/${phone}?text=${encodeURIComponent(message)}`;
+
+      // ✅ Desktop fallback for WhatsApp Web
+      if (/Windows|Mac/i.test(navigator.userAgent)) {
+        url = `https://web.whatsapp.com/send?phone=${phone}&text=${encodeURIComponent(message)}`;
+      }
+
+      window.open(url, "_blank");
+    });
+  });
+</script>
+
 
 <style>
 .digital-printing {

@@ -91,7 +91,33 @@
           <p>Affordable, professional, and creative solutions for your brand.</p>
         </div>
 
-        <a href="#contact" class="cta-btn">Let’s Create Your Design 🚀</a>
+        <a href="#" class="cta-btn" onclick="sendWhatsapp()">Let’s Create Your Design 🚀</a> 
+
+<script>
+  function sendWhatsapp() {
+    // ✅ New Zealand number (without + and spaces)
+    let phoneNumber = "64225444005";  
+
+    // ✅ Apna custom message
+    let message = "Hello, I am interested, send me more information. Please share more details.";
+
+    // ✅ Encode message
+    let encodedMessage = encodeURIComponent(message);
+
+    // ✅ Universal WhatsApp link
+    let whatsappURL = "https://wa.me/" + phoneNumber + "?text=" + encodedMessage;
+
+    // ✅ Desktop (WhatsApp Web) & Mobile Auto Open
+    if (/Windows|Mac/i.test(navigator.userAgent)) {
+      whatsappURL = "https://web.whatsapp.com/send?phone=" + phoneNumber + "&text=" + encodedMessage;
+    }
+
+    // ✅ Open WhatsApp
+    window.open(whatsappURL, "_blank");
+  }
+</script>
+
+
       </div>
 
       <!-- Right Image -->

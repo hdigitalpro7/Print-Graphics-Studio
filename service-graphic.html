@@ -64,7 +64,6 @@
     <a href="https://wa.me/+64225444005"><button class="quote-btn">Get Quote</button></a>
   </div>
 </nav>
-
 <!-- Graphic Designing Section -->
 <section class="graphic-section">
   <div class="container">
@@ -77,7 +76,7 @@
         <img src="graphix-service-img/img1.jpeg" alt="Logo Design">
         <h3>Logo Design</h3>
         <p>Unique and professional logos that define your brand identity.</p>
-        <button class="order-btn">Order Now</button>
+        <button class="order-btn" data-service="Logo Design">Order Now</button>
       </div>
 
       <!-- Card 2 -->
@@ -85,7 +84,7 @@
         <img src="graphix-service-img/img2.jpeg" alt="Menu Design">
         <h3>Menu Design</h3>
         <p>Stylish menus that impress customers and showcase your dishes.</p>
-        <button class="order-btn">Order Now</button>
+        <button class="order-btn" data-service="Menu Design">Order Now</button>
       </div>
 
       <!-- Card 3 -->
@@ -93,7 +92,7 @@
         <img src="graphix-service-img/img3.jpeg" alt="Flyer Design">
         <h3>Flyer Design</h3>
         <p>Catchy flyers to promote your business, events, and offers.</p>
-        <button class="order-btn">Order Now</button>
+        <button class="order-btn" data-service="Flyer Design">Order Now</button>
       </div>
 
       <!-- Card 4 -->
@@ -101,7 +100,7 @@
         <img src="graphix-service-img/img4.jpeg" alt="Poster Design">
         <h3>Poster Design</h3>
         <p>Eye-catching posters designed to grab attention instantly.</p>
-        <button class="order-btn">Order Now</button>
+        <button class="order-btn" data-service="Poster Design">Order Now</button>
       </div>
 
       <!-- Card 5 -->
@@ -109,7 +108,7 @@
         <img src="graphix-service-img/img5.jpeg" alt="T-Shirt Print">
         <h3>T-Shirt Print</h3>
         <p>Custom t-shirt prints with bold and creative designs.</p>
-        <button class="order-btn">Order Now</button>
+        <button class="order-btn" data-service="T-Shirt Print">Order Now</button>
       </div>
 
       <!-- Card 6 -->
@@ -117,7 +116,7 @@
         <img src="graphix-service-img/img6.jpeg" alt="Car Stickers">
         <h3>Car Stickers</h3>
         <p>Personalized car stickers that reflect your style & brand.</p>
-        <button class="order-btn">Order Now</button>
+        <button class="order-btn" data-service="Car Stickers">Order Now</button>
       </div>
 
       <!-- Card 7 -->
@@ -125,11 +124,32 @@
         <img src="graphix-service-img/img7.jpeg" alt="Sticker Design">
         <h3>Sticker Design</h3>
         <p>Custom stickers that add personality to your products.</p>
-        <button class="order-btn">Order Now</button>
+        <button class="order-btn" data-service="Sticker Design">Order Now</button>
       </div>
     </div>
   </div>
 </section>
+
+<!-- WhatsApp Integration -->
+<script>
+  document.querySelectorAll(".order-btn").forEach(btn => {
+    btn.addEventListener("click", () => {
+      let service = btn.getAttribute("data-service"); 
+      let phone = "+64225444005"; // ✅ आपका नंबर बिना + और स्पेस के
+      let message = `Hello, I am interested in ordering ${service}. Please share more details.`; 
+      
+      // ✅ Mobile + Desktop दोनों पर काम करेगा
+      let url = `https://api.whatsapp.com/send?phone=${phone}&text=${encodeURIComponent(message)}`;
+
+      // ✅ Desktop Web के लिए fallback
+      if (navigator.userAgent.includes("Windows") || navigator.userAgent.includes("Mac")) {
+        url = `https://web.whatsapp.com/send?phone=${phone}&text=${encodeURIComponent(message)}`;
+      }
+
+      window.open(url, "_blank");
+    });
+  });
+</script>
 
 <!-- CSS -->
 <style>
