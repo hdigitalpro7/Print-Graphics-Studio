@@ -161,26 +161,21 @@
   </div>
 </section>
 
-<!-- WhatsApp Integration -->
 <script>
-  document.querySelectorAll(".order-btn").forEach(btn => {
-    btn.addEventListener("click", (e) => {
-      e.preventDefault();
+document.querySelectorAll(".order-btn").forEach(btn => {
+  btn.addEventListener("click", (e) => {
+    e.preventDefault();
 
-      let service = btn.getAttribute("data-service"); 
-      let phone = "64225444005"; // ✅ Your WhatsApp number without + or spaces
-      let message = `Hello, I am interested in ordering ${service}. Please share more details.`; 
+    const service = btn.getAttribute("data-service") || "Signage Service";
+    const to = "panmuregraphics@gmail.com";
+    const subject = `Order Inquiry: ${service}`;
+    const body = `Hello Team,\n\nI am interested in ordering: ${service}.\nPlease share more details.\n\nThanks,`;
 
-      let url = `https://wa.me/${phone}?text=${encodeURIComponent(message)}`;
-
-      // ✅ Desktop fallback for WhatsApp Web
-      if (/Windows|Mac/i.test(navigator.userAgent)) {
-        url = `https://web.whatsapp.com/send?phone=${phone}&text=${encodeURIComponent(message)}`;
-      }
-
-      window.open(url, "_blank");
-    });
+    // open Gmail compose in new tab
+    const gmailUrl = `https://mail.google.com/mail/?view=cm&fs=1&to=${to}&su=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+    window.open(gmailUrl, "_blank");
   });
+});
 </script>
 
 
