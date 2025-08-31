@@ -22,10 +22,9 @@
     <div>
       <a href="#"><i class="fab fa-facebook-f"></i></a>
       <a href="#"><i class="fab fa-whatsapp"></i></a>
-      <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-tiktok"></i></a>
     </div>
   </div>
-
  <!-- NAVBAR -->
 <nav>
   <div class="logo">
@@ -52,7 +51,6 @@
       </a>
       <div class="dropdown-menu">
         <a href="service-sign.html">All Signage</a>
-        <a href="service-graphic.html">Graphic Designing</a>
         <a href="service-large.html">Large Printing</a>
         <a href="service-digital.html">Digital Printing</a>
         <a href="service-web.html">Website Designing</a>
@@ -74,7 +72,7 @@
     <div class="website-grid">
       <!-- Card 1 -->
       <div class="website-card">
-        <img src="website-service-img/img1.jpeg" alt="Basic Website">
+        <img src="website-service-img/img1.jpeg" alt="Basic Website" loading="lazy">
         <h3>Basic Websites</h3>
         <p>Clean and simple static websites, perfect for small businesses & startups.</p>
         <button class="order-btn" data-service="Basic Website">Order Now</button>
@@ -82,7 +80,7 @@
 
       <!-- Card 2 -->
       <div class="website-card">
-        <img src="website-service-img/img2.jpeg" alt="E-commerce Website">
+        <img src="website-service-img/img2.jpeg" alt="E-commerce Website" loading="lazy">
         <h3>E-commerce</h3>
         <p>Powerful online stores with secure payment, cart & product management.</p>
         <button class="order-btn" data-service="E-commerce Website">Order Now</button>
@@ -90,7 +88,7 @@
 
       <!-- Card 3 -->
       <div class="website-card">
-        <img src="website-service-img/img3.jpeg" alt="Portfolio Website">
+        <img src="website-service-img/img3.jpeg" alt="Portfolio Website" loading="lazy">
         <h3>Portfolio Websites</h3>
         <p>Showcase your work with stunning portfolio designs that attract clients.</p>
         <button class="order-btn" data-service="Portfolio Website">Order Now</button>
@@ -98,7 +96,7 @@
 
       <!-- Card 4 -->
       <div class="website-card">
-        <img src="website-service-img/img4.jpeg" alt="Corporate Website">
+        <img src="website-service-img/img4.jpeg" alt="Corporate Website" loading="lazy">
         <h3>Corporate Websites</h3>
         <p>Professional, modern, and responsive websites for growing businesses.</p>
         <button class="order-btn" data-service="Corporate Website">Order Now</button>
@@ -106,7 +104,7 @@
 
       <!-- Card 5 -->
       <div class="website-card">
-        <img src="website-service-img/img5.jpeg" alt="Blog Website">
+        <img src="website-service-img/img5.jpeg" alt="Blog Website" loading="lazy">
         <h3>Blogs & News</h3>
         <p>Creative blog layouts and news portals optimized for SEO & engagement.</p>
         <button class="order-btn" data-service="Blog & News Website">Order Now</button>
@@ -114,7 +112,7 @@
 
       <!-- Card 6 -->
       <div class="website-card">
-        <img src="website-service-img/img6.jpeg" alt="Custom Website">
+        <img src="website-service-img/img6.jpeg" alt="Custom Website" loading="lazy">
         <h3>Custom Websites</h3>
         <p>Fully customized solutions with unique UI/UX & advanced functionality.</p>
         <button class="order-btn" data-service="Custom Website">Order Now</button>
@@ -122,26 +120,32 @@
     </div>
   </div>
 </section>
+
 <script>
-  document.querySelectorAll(".order-btn").forEach(btn => {
-    btn.addEventListener("click", () => {
-      let service = btn.getAttribute("data-service"); 
-      let phone = "+64225444005"; // आपका नंबर सही फॉर्मेट में
-      let message = `Hello, I am interested in ordering a ${service}. Please share more details.`; 
-      
-      // ✅ Mobile + Desktop दोनों पर काम करेगा
-      let url = `https://api.whatsapp.com/send?phone=${phone}&text=${encodeURIComponent(message)}`;
+document.querySelectorAll(".order-btn").forEach(btn => {
+  btn.addEventListener("click", (e) => {
+    e.preventDefault();
 
-      // ✅ Desktop Web के लिए fallback
-      if (navigator.userAgent.includes("Windows") || navigator.userAgent.includes("Mac")) {
-        url = `https://web.whatsapp.com/send?phone=${phone}&text=${encodeURIComponent(message)}`;
-      }
+    const service = btn.getAttribute("data-service") || "Website Service";
+    const to = "panmuregraphics@gmail.com";
+    const subject = `Order Inquiry: ${service}`;
+    const body = `Hello Team,\n\nI am interested in ordering: ${service}.\nPlease share more details.\n\nThanks,`;
 
-      window.open(url, "_blank");
-    });
+    // Gmail link
+    const gmailUrl = `https://mail.google.com/mail/?view=cm&fs=1&to=${to}&su=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+
+    // Universal mailto fallback
+    const mailtoUrl = `mailto:${to}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+
+    // If Gmail works (Chrome/Android), use it, otherwise fallback
+    if (navigator.userAgent.includes("Chrome") || navigator.userAgent.includes("Android")) {
+      window.open(gmailUrl, "_blank");
+    } else {
+      window.location.href = mailtoUrl;
+    }
   });
+});
 </script>
-
 
 
 <!-- CSS -->
@@ -236,7 +240,6 @@
       <p>Transforming your ideas into stunning prints & designs. Creativity meets quality in every project.</p>
       <div class="social-icons">
         <a href="#"><i class="fab fa-facebook-f"></i></a>
-        <a href="#"><i class="fab fa-instagram"></i></a>
       <a href="#"><i class="fab fa-tiktok"></i></a>
 <a href="#"><i class="fab fa-whatsapp"></i></a>
 
@@ -273,7 +276,7 @@
 <div class="footer-card">
   <h3>Contact Info</h3>
   <ul>
-    <li>📍 53 Queens Road, Auckland</li>
+    <li>📍 53 Queens Road, Panmure, Auckland 1072, New Zealand</li>
     <li>📞 +64 225444005</li>
     <li>✉️ panmuregraphics@gmail.com</li>
     <li>🕒 Business Hours:</li>
@@ -290,7 +293,6 @@
     <p>&copy; 2025 Print & Graphics Studio. All Rights Reserved.</p>
   </div>
 </footer>
-
 <script src="main script/slider.js"></script>
 <script src="main script/toggle.js"></script>
 </body>

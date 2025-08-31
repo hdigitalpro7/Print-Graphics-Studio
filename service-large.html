@@ -11,8 +11,7 @@
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 </head>
 <body>
-
-     <!-- TOP INFO -->
+ <!-- TOP INFO -->
   <div class="top-info">
     <div>
       <a href="tel:+64225444005"><i class="fas fa-phone"></i> +64 225444005</a>
@@ -22,7 +21,7 @@
     <div>
       <a href="#"><i class="fab fa-facebook-f"></i></a>
       <a href="#"><i class="fab fa-whatsapp"></i></a>
-      <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-tiktok"></i></a>
     </div>
   </div>
 
@@ -52,7 +51,6 @@
       </a>
       <div class="dropdown-menu">
         <a href="service-sign.html">All Signage</a>
-        <a href="service-graphic.html">Graphic Designing</a>
         <a href="service-large.html">Large Printing</a>
         <a href="service-digital.html">Digital Printing</a>
         <a href="service-web.html">Website Designing</a>
@@ -73,44 +71,49 @@
     <p class="section-subtitle">High-quality large format printing to make your brand stand out anywhere!</p>
     
     <div class="printing-grid">
-      <!-- Item -->
+      <!-- Item 1 -->
       <div class="print-card">
-        <img src="largeprint-service-img/img1.jpeg" alt="Banners">
+        <img src="largeprint-service-img/img1.jpeg" alt="Banners" loading="lazy">
         <h3>Banners</h3>
         <p>Durable and vibrant banners perfect for promotions, events, and displays.</p>
         <button class="order-btn" data-service="Banners">Order Now</button>
       </div>
       
+      <!-- Item 2 -->
       <div class="print-card">
-        <img src="largeprint-service-img/img2.jpeg" alt="Pull-up Banners">
+        <img src="largeprint-service-img/img2.jpeg" alt="Pull-up Banners" loading="lazy">
         <h3>Pull-up Banners</h3>
         <p>Portable and professional pull-up banners ideal for exhibitions & presentations.</p>
         <button class="order-btn" data-service="Pull-up Banners">Order Now</button>
       </div>
       
+      <!-- Item 3 -->
       <div class="print-card">
-        <img src="largeprint-service-img/img3.jpeg" alt="Poster">
+        <img src="largeprint-service-img/img3.jpeg" alt="Poster" loading="lazy">
         <h3>Poster</h3>
         <p>Eye-catching posters designed for indoor and outdoor advertising.</p>
         <button class="order-btn" data-service="Poster">Order Now</button>
       </div>
       
+      <!-- Item 4 -->
       <div class="print-card">
-        <img src="largeprint-service-img/img4.jpeg" alt="Canvas">
+        <img src="largeprint-service-img/img4.jpeg" alt="Canvas" loading="lazy">
         <h3>Canvas</h3>
         <p>Premium quality canvas prints to bring your designs to life.</p>
         <button class="order-btn" data-service="Canvas">Order Now</button>
       </div>
       
+      <!-- Item 5 -->
       <div class="print-card">
-        <img src="largeprint-service-img/img5.jpeg" alt="Flags">
+        <img src="largeprint-service-img/img5.jpeg" alt="Flags" loading="lazy">
         <h3>Flags</h3>
         <p>Custom printed flags for events, promotions, and branding.</p>
         <button class="order-btn" data-service="Flags">Order Now</button>
       </div>
       
+      <!-- Item 6 -->
       <div class="print-card">
-        <img src="largeprint-service-img/img6.jpeg" alt="Laminations">
+        <img src="largeprint-service-img/img6.jpeg" alt="Laminations" loading="lazy">
         <h3>Laminations</h3>
         <p>Protect your prints with high-quality glossy or matte laminations.</p>
         <button class="order-btn" data-service="Laminations">Order Now</button>
@@ -119,26 +122,32 @@
   </div>
 </section>
 
-<!-- WhatsApp Integration -->
 <script>
-  document.querySelectorAll(".order-btn").forEach(btn => {
-    btn.addEventListener("click", () => {
-      let service = btn.getAttribute("data-service"); 
-      let phone = "64225444005"; // ✅ आपका नंबर बिना + और स्पेस के
-      let message = `Hello, I am interested in ordering ${service}. Please share more details.`; 
-      
-      // ✅ Mobile + Desktop दोनों पर काम करेगा
-      let url = `https://api.whatsapp.com/send?phone=${phone}&text=${encodeURIComponent(message)}`;
+document.querySelectorAll(".order-btn").forEach(btn => {
+  btn.addEventListener("click", (e) => {
+    e.preventDefault();
 
-      // ✅ Desktop Web के लिए fallback
-      if (navigator.userAgent.includes("Windows") || navigator.userAgent.includes("Mac")) {
-        url = `https://web.whatsapp.com/send?phone=${phone}&text=${encodeURIComponent(message)}`;
-      }
+    const service = btn.getAttribute("data-service") || "Large Printing Service";
+    const to = "panmuregraphics@gmail.com";
+    const subject = `Order Inquiry: ${service}`;
+    const body = `Hello Team,\n\nI am interested in ordering: ${service}.\nPlease share more details.\n\nThanks,`;
 
-      window.open(url, "_blank");
-    });
+    // Gmail link
+    const gmailUrl = `https://mail.google.com/mail/?view=cm&fs=1&to=${to}&su=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+
+    // Universal mailto fallback
+    const mailtoUrl = `mailto:${to}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+
+    // If Gmail works (Chrome/Android), use it, otherwise fallback
+    if (navigator.userAgent.includes("Chrome") || navigator.userAgent.includes("Android")) {
+      window.open(gmailUrl, "_blank");
+    } else {
+      window.location.href = mailtoUrl;
+    }
   });
+});
 </script>
+
 
 <!-- CSS -->
 <style>
@@ -233,7 +242,6 @@
       <p>Transforming your ideas into stunning prints & designs. Creativity meets quality in every project.</p>
       <div class="social-icons">
         <a href="#"><i class="fab fa-facebook-f"></i></a>
-        <a href="#"><i class="fab fa-instagram"></i></a>
       <a href="#"><i class="fab fa-tiktok"></i></a>
 <a href="#"><i class="fab fa-whatsapp"></i></a>
 
@@ -270,7 +278,7 @@
 <div class="footer-card">
   <h3>Contact Info</h3>
   <ul>
-    <li>📍 53 Queens Road, Auckland</li>
+    <li>📍 53 Queens Road, Panmure, Auckland 1072, New Zealand</li>
     <li>📞 +64 225444005</li>
     <li>✉️ panmuregraphics@gmail.com</li>
     <li>🕒 Business Hours:</li>

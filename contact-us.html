@@ -22,7 +22,7 @@
     <div>
       <a href="#"><i class="fab fa-facebook-f"></i></a>
       <a href="#"><i class="fab fa-whatsapp"></i></a>
-      <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-tiktok"></i></a>
     </div>
   </div>
 
@@ -52,7 +52,6 @@
       </a>
       <div class="dropdown-menu">
         <a href="service-sign.html">All Signage</a>
-        <a href="service-graphic.html">Graphic Designing</a>
         <a href="service-large.html">Large Printing</a>
         <a href="service-digital.html">Digital Printing</a>
         <a href="service-web.html">Website Designing</a>
@@ -93,44 +92,34 @@
   <!-- Right Form -->
 <div class="contact-form">
   <h3>Send a Message</h3>
-  <form id="whatsappForm">
+  <form id="emailForm">
     <input type="text" id="name" placeholder="Your Name" required>
     <input type="email" id="email" placeholder="Your Email" required>
     <input type="tel" id="phone" placeholder="Phone Number" pattern="[0-9]{10}" required>
-    <textarea id="message" placeholder="Your Message" required></textarea>
-    <button type="submit">Send on WhatsApp</button>
+    <textarea id="message" placeholder="Your Message / Selected Product Details"></textarea>
+    <button type="submit">Send via Email</button>
   </form>
 </div>
 
 <script>
-  document.getElementById("whatsappForm").addEventListener("submit", function(e) {
-    e.preventDefault();
+document.getElementById("emailForm").addEventListener("submit", function(e) {
+  e.preventDefault(); // prevent default form submission
 
-    let name = document.getElementById("name").value;
-    let email = document.getElementById("email").value;
-    let phone = document.getElementById("phone").value; // ✅ subject ki jagah phone
-    let message = document.getElementById("message").value;
+  const name = document.getElementById("name").value;
+  const email = document.getElementById("email").value;
+  const phone = document.getElementById("phone").value;
+  const message = document.getElementById("message").value;
 
-    let phoneNumber = "64225444005"; // ✅ Apna WhatsApp number (without + sign)
+  const to = "panmuregraphics@gmail.com"; // your email
+  const subject = "Website Contact Form Message";
 
-    let encodedMessage = encodeURIComponent(
-      "📩 New Contact Form Submission:\n\n" +
-      "👤 Name: " + name + "\n" +
-      "📧 Email: " + email + "\n" +
-      "📞 Phone: " + phone + "\n" +   // ✅ phone number show hoga
-      "💬 Message: " + message
-    );
+  // ✅ Include message + optional product/service details
+  const body = `Hello Team,\n\nYou have received a new message from your website contact form:\n\nName: ${name}\nEmail: ${email}\nPhone: ${phone}\nMessage:\n${message}\n\nThanks.`;
 
-    // ✅ Universal WhatsApp link
-    let whatsappURL = "https://wa.me/" + phoneNumber + "?text=" + encodedMessage;
+  const mailtoUrl = `mailto:${to}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
 
-    // ✅ Desktop (WhatsApp Web) & Mobile Auto Open
-    if (/Windows|Mac/i.test(navigator.userAgent)) {
-      whatsappURL = "https://web.whatsapp.com/send?phone=" + phoneNumber + "&text=" + encodedMessage;
-    }
-
-    window.open(whatsappURL, "_blank");
-  });
+  window.location.href = mailtoUrl;
+});
 </script>
 
     </div>
@@ -377,9 +366,6 @@
 </div>
 
 
-
-
-
 <!-- Creative Footer with Purple Box Shadow Hover -->
 <footer class="creative-footer">
   <div class="footer-container">
@@ -389,7 +375,6 @@
       <p>Transforming your ideas into stunning prints & designs. Creativity meets quality in every project.</p>
       <div class="social-icons">
         <a href="#"><i class="fab fa-facebook-f"></i></a>
-        <a href="#"><i class="fab fa-instagram"></i></a>
       <a href="#"><i class="fab fa-tiktok"></i></a>
 <a href="#"><i class="fab fa-whatsapp"></i></a>
 
@@ -426,7 +411,7 @@
 <div class="footer-card">
   <h3>Contact Info</h3>
   <ul>
-    <li>📍  53 Queens Road, Panmure, Auckland 1072, New Zealand</li>
+    <li>📍 53 Queens Road, Panmure, Auckland 1072, New Zealand</li>
     <li>📞 +64 225444005</li>
     <li>✉️ panmuregraphics@gmail.com</li>
     <li>🕒 Business Hours:</li>

@@ -1,0 +1,144 @@
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: #000;
+  color: #fff;
+}
+
+/* Section Layout */
+.about-section {
+  padding: 50px 20px;
+}
+
+.about-container {
+  display: flex;
+  align-items: stretch;
+  max-width: 1200px;
+  margin: auto;
+  gap: 30px;
+}
+
+/* Left Content */
+.about-content {
+  flex: 1.2;
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(10px);
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 0 20px rgba(0, 255, 255, 0.2);
+}
+
+/* Badge */
+.since-badge {
+  display: inline-block;
+  padding: 6px 14px;
+  border: 1px solid #a020f0;
+  border-radius: 50px;
+  background: rgba(160, 32, 240, 0.15);
+  font-size: 14px;
+  margin-bottom: 15px;
+}
+
+/* Heading */
+.about-content h2 {
+  font-size: 2em;
+  font-weight: 700;
+  margin-top: 0;
+}
+.about-content h2 span {
+  color: #ff00ff;
+}
+
+/* Features */
+.features {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 15px 0;
+}
+.features span {
+  background: rgba(0, 255, 255, 0.1);
+  padding: 6px 12px;
+  border-radius: 25px;
+  font-size: 14px;
+  transition: background 0.3s;
+}
+.features span:hover {
+  background: rgba(0, 255, 255, 0.3);
+}
+
+/* History */
+.history {
+  display: flex;
+  gap: 20px;
+  margin: 20px 0;
+  flex-wrap: wrap;
+}
+.history h4 {
+  color: cyan;
+  margin-bottom: 5px;
+}
+
+/* Services List */
+.services ul {
+  list-style: none;
+  padding: 0;
+}
+.services li {
+  margin: 5px 0;
+}
+.services li::before {
+  content: "✔";
+  color: cyan;
+  margin-right: 8px;
+}
+
+/* Right Image */
+.about-image {
+  flex: 1;
+}
+.about-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 15px;
+  box-shadow: 0 0 20px rgba(255, 0, 255, 0.3);
+}
+
+/* Mission & Vision Section */
+.mission-vision {
+  max-width: 1200px;
+  margin: 50px auto 0;
+  display: flex;
+  gap: 30px;
+  padding: 0 20px;
+}
+.mv-card {
+  flex: 1;
+  background: rgba(255, 255, 255, 0.05);
+  padding: 30px;
+  border-radius: 15px;
+  backdrop-filter: blur(8px);
+  box-shadow: 0 0 20px rgba(0, 255, 255, 0.2);
+  transition: transform 0.3s ease;
+}
+.mv-card:hover {
+  transform: translateY(-5px);
+}
+.mv-card h3 {
+  color: cyan;
+  margin-bottom: 15px;
+}
+
+/* Responsive */
+@media(max-width: 768px) {
+  .about-container {
+    flex-direction: column;
+  }
+  .mission-vision {
+    flex-direction: column;
+  }
+  .about-image img {
+    height: auto;
+  }
+}

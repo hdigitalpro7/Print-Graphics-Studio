@@ -1,0 +1,73 @@
+.why-choose-new {
+  padding: 90px 20px;
+  background: #f7f7f9;
+}
+
+.wc-header {
+  text-align: center;
+  max-width: 750px;
+  margin: 0 auto 60px;
+}
+
+.wc-badge {
+  display: inline-block;
+  background: #7c3aed;
+  color: #fff;
+  padding: 6px 18px;
+  border-radius: 30px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  margin-bottom: 15px;
+}
+
+.wc-header h2 {
+  font-size: 2.2rem;
+  font-weight: 800;
+  margin-bottom: 15px;
+  color: #222;
+}
+
+.wc-header p {
+  font-size: 1.05rem;
+  color: #555;
+  line-height: 1.6;
+}
+
+.wc-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 25px;
+}
+
+.wc-card {
+  background: #fff;
+  padding: 35px 25px;
+  text-align: center;
+  border-radius: 16px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.wc-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 30px rgba(0,0,0,0.12);
+}
+
+.wc-card i {
+  font-size: 2rem;
+  color: #7c3aed;
+  margin-bottom: 15px;
+}
+
+.wc-card h3 {
+  font-size: 1.2rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+  color: #222;
+}
+
+.wc-card p {
+  font-size: 0.95rem;
+  color: #555;
+  line-height: 1.5;
+}

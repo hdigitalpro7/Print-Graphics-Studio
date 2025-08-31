@@ -1,0 +1,62 @@
+/* Base CTA Style */
+.modern-cta-section {
+  background: linear-gradient(145deg, #1e1e1e, #252525);
+  padding: 70px 20px;
+  text-align: center;
+  border-radius: 20px;
+  max-width: 900px;
+  margin: 60px auto;
+  color: #ddd;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Decorative Shape */
+.modern-cta-section::before {
+  content: "";
+  position: absolute;
+  top: -50px;
+  right: -50px;
+  width: 200px;
+  height: 200px;
+  background: linear-gradient(135deg, rgba(124, 58, 237, 0.2), transparent);
+  border-radius: 50%;
+  z-index: 0;
+}
+
+.cta-container {
+  position: relative;
+  z-index: 1;
+}
+
+.modern-cta-section h2 {
+  font-size: 2.5rem;
+  font-weight: 800;
+  margin-bottom: 15px;
+  color: #fff;
+}
+
+.modern-cta-section p {
+  font-size: 1.2rem;
+  margin-bottom: 30px;
+  color: #bbb;
+  line-height: 1.5;
+}
+
+/* Button Style */
+.btn-cta {
+  background: linear-gradient(135deg, #7c3aed, #a78bfa);
+  padding: 14px 40px;
+  color: white;
+  font-weight: 700;
+  font-size: 1.1rem;
+  border-radius: 50px;
+  text-decoration: none;
+  transition: transform 0.3s ease, background 0.3s ease;
+  display: inline-block;
+}
+
+.btn-cta:hover {
+  transform: translateY(-3px);
+  background: linear-gradient(135deg, #a78bfa, #7c3aed);
+}

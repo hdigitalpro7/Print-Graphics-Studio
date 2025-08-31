@@ -26,12 +26,14 @@
     <div>
       <a href="#"><i class="fab fa-facebook-f"></i></a>
       <a href="#"><i class="fab fa-whatsapp"></i></a>
-      <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-tiktok"></i></a>
     </div>
   </div>
 
- <!-- NAVBAR -->
+<!-- ✅ NAVBAR -->
+<!-- ✅ NAVBAR -->
 <nav>
+  <!-- Logo -->
   <div class="logo">
     <img src="IMAGES/fd.png" alt="Logo">
     <div class="logo-text">
@@ -40,12 +42,18 @@
     </div>
   </div>
 
-  <!-- TOGGLE BUTTON -->
-  <button id="toggleBtn" class="toggle-btn" onclick="toggleMenu()">
+  <!-- ✅ Hamburger Icon (Mobile) -->
+  <button class="toggle-btn" onclick="openMenu()">
     <i class="fas fa-bars"></i>
   </button>
 
+  <!-- ✅ MENU -->
   <div class="menu" id="menu">
+    <!-- ❌ Close Button inside menu -->
+    <div class="close-btn" onclick="closeMenu()">
+      <i class="fas fa-times"></i>
+    </div>
+
     <a href="index.html"><i class="fas fa-home"></i> Home</a>
     <a href="about.html"><i class="fas fa-info-circle"></i> About Us</a>
 
@@ -56,7 +64,6 @@
       </a>
       <div class="dropdown-menu">
         <a href="service-sign.html">All Signage</a>
-        <a href="service-graphic.html">Graphic Designing</a>
         <a href="service-large.html">Large Printing</a>
         <a href="service-digital.html">Digital Printing</a>
         <a href="service-web.html">Website Designing</a>
@@ -64,13 +71,55 @@
     </div>
 
     <a href="graphic.html"><i class="fas fa-user-edit"></i> Graphic Designer</a>
-    <a href="file-sepci.html"><i class="fas fa-file-alt"></i> FileSpecifications</a>
+    <a href="file-sepci.html"><i class="fas fa-file-alt"></i> File Specifications</a>
     <a href="contact-us.html"><i class="fas fa-envelope"></i> Contact</a>
     <a href="https://wa.me/+64225444005"><button class="quote-btn">Get Quote</button></a>
   </div>
 </nav>
 
-<!-- HERO BANNER SLIDER --> 
+<!-- ✅ JS -->
+<script>
+  function openMenu() {
+    document.getElementById("menu").classList.add("show");
+    document.body.classList.add("menu-open");
+  }
+  function closeMenu() {
+    document.getElementById("menu").classList.remove("show");
+    document.body.classList.remove("menu-open");
+  }
+  function toggleDropdown(e) {
+    e.preventDefault();
+    e.target.parentElement.classList.toggle("show");
+  }
+</script>
+
+<!-- ✅ EXTRA CSS for close button -->
+<style>
+  /* ✅ Close button style */
+.close-btn {
+  position: absolute;
+  top: 15px;
+  right: 20px;
+  font-size: 28px;
+  color: #5a2d91;
+  cursor: pointer;
+  transition: 0.3s;
+  display: none;   /* by default hidden */
+}
+.close-btn:hover { color: #ff9800; }
+
+/* ✅ Sirf mobile (<=768px) me show karo */
+@media(max-width:768px){
+  .close-btn {
+    display: block;
+  }
+}
+
+</style>
+
+
+<br>
+<!-- HERO BANNER SLIDER -->
 <section class="hero-banner">
   <div class="slides">
     <!-- SLIDE 1 -->
@@ -86,7 +135,13 @@
           <li>✔ Next-Day Delivery Available</li>
         </ul>
         <div class="hero-actions">
-          <a href="service-digital.html"><button class="hero-btn">Get Started</button></a>
+          <button class="hero-btn order-btn"
+                  data-service="Business Cards"
+                  data-tagline="Premium Quality Prints"
+                  data-details="Stand out with premium business cards designed for lasting impressions. Crafted with modern designs and the highest quality finish."
+                  data-features="Matte & Gloss Finish, Custom Shapes & Sizes, Next-Day Delivery Available">
+            Get Started
+          </button>
         </div>
       </div>
       <div class="hero-image">
@@ -98,7 +153,7 @@
     <div class="slide">
       <div class="hero-content">
         <span class="tagline">Creative Promotion</span>
-        <h1>Flyer Design</h1>
+        <h1>Flyers</h1>
         <p>Distribute your message effectively with eye-catching flyers tailored for impact.</p>
         <ul class="features">
           <li>✔ Attractive Layouts</li>
@@ -106,7 +161,13 @@
           <li>✔ Print & Digital Versions</li>
         </ul>
         <div class="hero-actions">
-          <a href="service-graphic.html"><button class="hero-btn">Get Started</button></a>
+          <button class="hero-btn order-btn"
+                  data-service="Flyers"
+                  data-tagline="Creative Promotion"
+                  data-details="Distribute your message effectively with eye-catching flyers tailored for impact."
+                  data-features="Attractive Layouts, Multiple Sizes Available, Print & Digital Versions">
+            Get Started
+          </button>
         </div>
       </div>
       <div class="hero-image">
@@ -118,7 +179,7 @@
     <div class="slide">
       <div class="hero-content">
         <span class="tagline">Corporate Identity</span>
-        <h1>Brochure Design</h1>
+        <h1>Brochures Design</h1>
         <p>Showcase your products and services with professional brochures that engage customers.</p>
         <ul class="features">
           <li>✔ Bi-Fold & Tri-Fold Options</li>
@@ -126,7 +187,13 @@
           <li>✔ Customizable Layouts</li>
         </ul>
         <div class="hero-actions">
-          <a href="service-graphic.html"><button class="hero-btn">Get Started</button></a>
+          <button class="hero-btn order-btn"
+                  data-service="Brochures Design"
+                  data-tagline="Corporate Identity"
+                  data-details="Showcase your products and services with professional brochures that engage customers."
+                  data-features="Bi-Fold & Tri-Fold Options, High-Resolution Print, Customizable Layouts">
+            Get Started
+          </button>
         </div>
       </div>
       <div class="hero-image">
@@ -146,7 +213,13 @@
           <li>✔ Weather Resistant</li>
         </ul>
         <div class="hero-actions">
-          <a href="service-graphic.html"><button class="hero-btn">Get Started</button></a>
+          <button class="hero-btn order-btn"
+                  data-service="Signage Design"
+                  data-tagline="Brand Visibility"
+                  data-details="Enhance your brand presence with creative indoor and outdoor signage solutions."
+                  data-features="Indoor & Outdoor Options, Custom Materials & Sizes, Weather Resistant">
+            Get Started
+          </button>
         </div>
       </div>
       <div class="hero-image">
@@ -166,7 +239,13 @@
           <li>✔ Durable & Reusable</li>
         </ul>
         <div class="hero-actions">
-          <a href="service-graphic.html"><button class="hero-btn">Get Started</button></a>
+          <button class="hero-btn order-btn"
+                  data-service="Pull-Up Banner"
+                  data-tagline="Event Promotion"
+                  data-details="Make a big impact at events and exhibitions with professional pull-up banners."
+                  data-features="Portable & Easy Setup, High-Quality Prints, Durable & Reusable">
+            Get Started
+          </button>
         </div>
       </div>
       <div class="hero-image">
@@ -184,6 +263,40 @@
     <span class="dot"></span>
   </div>
 </section>
+
+<!-- JS for email -->
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const orderBtns = document.querySelectorAll(".order-btn");
+
+  orderBtns.forEach(btn => {
+    btn.addEventListener("click", () => {
+      const service = btn.dataset.service;
+      const tagline = btn.dataset.tagline;
+      const details = btn.dataset.details;
+      const features = btn.dataset.features;
+
+      const to = "panmuregraphics@gmail.com";
+      const subject = `Order Inquiry: ${service}`;
+      const body = `Hello Team,
+
+I am interested in ordering:
+
+Service: ${service}
+Tagline: ${tagline}
+Details: ${details}
+Features: ${features}
+
+Please share more details.
+
+Thanks,`;
+
+      const mailtoUrl = `mailto:${to}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+      window.location.href = mailtoUrl;
+    });
+  });
+});
+</script>
 
 
 
@@ -251,7 +364,7 @@
       <div class="card-body">
         <h3 class="service-title">Graphic Designing</h3>
         <p class="service-desc">Creative logos, flyers, brochures, posters, and branding designs tailored to your business needs.</p>
-        <a href="service-graphic.html" class="btn-order">View More</a>
+        <a href="graphic.html" class="btn-order">View More</a>
       </div>
     </article>
 
@@ -407,7 +520,6 @@
       <p>Transforming your ideas into stunning prints & designs. Creativity meets quality in every project.</p>
       <div class="social-icons">
         <a href="#"><i class="fab fa-facebook-f"></i></a>
-        <a href="#"><i class="fab fa-instagram"></i></a>
       <a href="#"><i class="fab fa-tiktok"></i></a>
 <a href="#"><i class="fab fa-whatsapp"></i></a>
 
@@ -444,7 +556,7 @@
 <div class="footer-card">
   <h3>Contact Info</h3>
   <ul>
-    <li>📍 53 Queens Road, Auckland</li>
+    <li>📍 53 Queens Road, Panmure, Auckland 1072, New Zealand</li>
     <li>📞 +64 225444005</li>
     <li>✉️ panmuregraphics@gmail.com</li>
     <li>🕒 Business Hours:</li>
